@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afstand til screening</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500&display=swap">
+<style>
+/* VOICE: rolig, klinisk rapport til sundhedsplanlægning; tal frem for pynt.
+   IDEA: et trykt regionsatlas – én stor korttavle med signaturforklaring og rangliste i margenen.
+   PICTURE: koropletkort over Region Syddanmark, sogne eller kommuner, med screeningssteder som prikker.
+   COLOUR and TYPE: hvid grund, blæk #14110f, ultramarin #1d2bd8 som accent, sekventiel blå skala; Spectral + Inter.
+   LAYOUT: titel med fund og tre nøgletal, så kort (2/3) og rangliste (1/3); stables under 900px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mut:light-dark(#5d5a66,#a3a1ad);
+--line:light-dark(#e3e2e8,#262838);--acc:light-dark(#1d2bd8,#8c95ff);--chip:light-dark(#f3f3f7,#171a2a);--land:light-dark(#e6e5ea,#23253a);--edge:light-dark(#ffffff,#0d0e18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px);max-width:1320px;margin:0 auto}
+h1{font:500 clamp(30px,4vw,46px)/1.08 Spectral,Georgia,serif;margin:0 0 12px;text-wrap:balance;max-width:24ch}
+.lede{color:var(--mut);max-width:68ch;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kpi{padding:14px 16px 14px 0}.kpi+.kpi{padding-left:16px;border-left:1px solid var(--line)}
+.kpi b{display:block;font:500 clamp(26px,3vw,36px)/1.1 Spectral,Georgia,serif;white-space:nowrap}
+.kpi span{color:var(--mut);font-size:14px}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin:22px 0 14px}
+.seg{display:inline-flex;background:var(--chip);border-radius:10px;padding:3px}
+.seg button{font:500 15px Inter,sans-serif;color:var(--ink);background:none;border:0;border-radius:8px;padding:0 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 3px #0002;color:var(--acc)}
+.seg button:focus-visible,label:focus-within{outline:2px solid var(--acc);outline-offset:2px}
+label.chk{display:inline-flex;gap:8px;align-items:center;font-size:15px;min-height:44px;cursor:pointer}
+label.chk input{width:18px;height:18px;accent-color:var(--acc)}
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;align-items:start}
+.fig{position:relative;min-height:340px;aspect-ratio:1/1.02;max-height:78vh;width:100%}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig path.a{stroke:var(--edge);stroke-width:.6;cursor:pointer}
+.fig path.a:hover,.fig path.a.on{stroke:var(--ink);stroke-width:1.6}
+.fig path.nb{fill:var(--land);stroke:var(--edge);stroke-width:.8;pointer-events:none}
+.fig path.k{fill:none;stroke:var(--ink);stroke-opacity:.55;stroke-width:1.1;pointer-events:none}
+.legend{display:flex;flex-wrap:wrap;align-items:flex-end;gap:0;margin:10px 0 4px;font-size:13px;color:var(--mut)}
+.legend div{flex:1 1 0;min-width:34px}.legend i{display:block;height:12px;margin-right:2px}
+.legend div:first-child i{border-radius:4px 0 0 4px}.legend div:last-child i{border-radius:0 4px 4px 0;margin-right:0}
+.keyrow{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin-top:6px}
+.keyrow span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;border:2px solid var(--edge);box-shadow:0 0 0 1px var(--ink)}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.4;box-shadow:0 6px 20px #0003;max-width:260px;opacity:0;transition:opacity .12s}
+.tip b{font-weight:600}.tip .n{font-variant-numeric:tabular-nums;white-space:nowrap}
+aside h2{font:500 22px/1.2 Spectral,Georgia,serif;margin:0 0 4px}
+aside p{margin:0 0 10px;color:var(--mut);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-weight:500;color:var(--mut);text-align:left;border-bottom:1px solid var(--line);padding:6px 4px}
+td{padding:6px 4px;border-bottom:1px solid var(--line)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.row{cursor:pointer}tr.row:hover td,tr.row.on td{background:var(--chip)}
+.bar{height:6px;border-radius:0 3px 3px 0;background:var(--acc);opacity:.75;margin-top:3px}
+.list{max-height:62vh;overflow-y:auto}
+input.s{font:16px Inter,sans-serif;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-bottom:8px}
+.notes{color:var(--mut);font-size:14px;max-width:80ch;border-top:1px solid var(--line);padding-top:16px;margin-top:28px}
+.notes li{margin-bottom:4px}
+#load{color:var(--mut);font-size:14px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.list{max-height:60vh}}
+@media(max-width:600px){.kpis{grid-template-columns:minmax(0,1fr)}.kpi+.kpi{padding-left:0;border-left:0;border-top:1px solid var(--line)}.fig{aspect-ratio:1/1.1}}
+@media(prefers-reduced-motion:reduce){.tip{transition:none}}
+</style>
+</head>
+<body>
+<div class="band">
+<h1>Langeland, Ærø og vestkysten har længst til screening</h1>
+<p class="lede">Gennemsnitlig afstand i luftlinje fra hver adgangsadresse i Region Syddanmark til nærmeste øjenlæge med ydernummer eller til et af de syv diabetesambulatorier.</p>
+<div class="kpis" id="kpis"></div>
+
+<div class="ctl" role="group" aria-label="Kortvalg">
+  <div class="seg" id="maal" aria-label="Mål">
+    <button data-v="alle" aria-pressed="true">Nærmeste samlet</button>
+    <button data-v="øjenlæge" aria-pressed="false">Øjenlæge</button>
+    <button data-v="diabetesambulatorium" aria-pressed="false">Diabetesamb.</button>
+  </div>
+  <div class="seg" id="lag" aria-label="Inddeling">
+    <button data-v="sogne" aria-pressed="true">Sogne</button>
+    <button data-v="kommuner" aria-pressed="false">Kommuner</button>
+  </div>
+  <label class="chk"><input type="checkbox" id="vis" checked> Vis screeningssteder</label>
+</div>
+
+<div class="grid">
+  <div>
+    <div class="fig" id="fig"><svg id="map" role="img" aria-label="Kort over gennemsnitlig afstand"></svg><div class="tip" id="tip"></div></div>
+    <div class="legend" id="legend"></div>
+    <div class="keyrow"><span><i class="dot" style="background:#e8590c"></i>Øjenlæge med ydernummer</span><span><i class="dot" style="background:#14110f;border-radius:2px"></i>Diabetesambulatorium</span><span>Tynde linjer: sogne · kraftige linjer: kommuner · gråt: nabo-regioner</span></div>
+    <p id="load">Henter kortdata…</p>
+  </div>
+  <aside>
+    <h2 id="rt">Rangliste</h2>
+    <p id="rs">Sorteret efter gennemsnitlig afstand, længst først.</p>
+    <input class="s" id="q" type="search" placeholder="Søg sogn eller kommune" aria-label="Søg">
+    <div class="list"><table><thead><tr><th>Område</th><th class="r">Adresser</th><th class="r">Gns. km</th></tr></thead><tbody id="tb"></tbody></table></div>
+  </aside>
+</div>
+
+<ul class="notes">
+  <li>Adresser: 625.894 gældende adgangsadresser (husnumre) fra DAR via Datafordeler, december 2026. En opgang med flere lejligheder tæller én gang.</li>
+  <li>Øjenlæger: aktive øjenlæger i SOR med overenskomst-ydernummer (09xxxx) under en speciallægepraksis – i hele landet, så nabo-regioner kan være nærmest.</li>
+  <li>Diabetesambulatorier: SDCO OUH Odense, Svendborg, Kolding, Esbjerg, Grindsted, Sønderborg og Tønder.</li>
+  <li>Afstand er luftlinje og tager ikke højde for vand eller vejnet; for øer er den reelle rejse længere.</li>
+</ul>
+</div>
+
+<script>
+{
+const BR=[2,4,6,8,10,15,20,25];
+const LIGHT=['#cce3fd','#9dc8f7','#6aabf1','#338ced','#2370cd','#1b64be','#1757ac','#0f4a96','#0e3d7e'];
+const DARK=['#0e3d7e','#0f4a96','#1757ac','#1b64be','#2370cd','#338ced','#6aabf1','#9dc8f7','#cce3fd'];
+const NAV={'alle':'nærmeste screeningssted','øjenlæge':'nærmeste øjenlæge','diabetesambulatorium':'nærmeste diabetesambulatorium'};
+const st={maal:'alle',lag:'sogne',vis:true,sel:null,q:''};
+const data={};let steder=[];
+const svg=document.getElementById('map'),tip=document.getElementById('tip'),fig=document.getElementById('fig');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const km=v=>v.toLocaleString('da-DK',{minimumFractionDigits:1,maximumFractionDigits:1})+' km';
+const dark=()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches};
+const col=v=>{let i=BR.findIndex(b=>v<b);if(i<0)i=BR.length;return(dark()?DARK:LIGHT)[i]};
+const val=p=>p['gns_'+st.maal];
+
+function proj(W,H){
+  let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;const k=Math.cos(55.3*Math.PI/180);
+  for(const f of data.kommuner.features)walk(f.geometry,(x,y)=>{x*=k;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y});
+  const pad=8,s=Math.min((W-2*pad)/(x1-x0),(H-2*pad)/(y1-y0));
+  const ox=(W-(x1-x0)*s)/2,oy=(H-(y1-y0)*s)/2;
+  return(x,y)=>[ox+(x*k-x0)*s,oy+(y1-y)*s];
+}
+function walk(g,fn){const polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;for(const p of polys)for(const r of p)for(const c of r)fn(c[0],c[1])}
+function path(g,P){const polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;let d='';
+  for(const p of polys)for(const r of p){r.forEach((c,i)=>{const[x,y]=P(c[0],c[1]);d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)});d+='Z'}return d}
+
+let cache={};
+function draw(){
+  if(!data.kommuner||!data.sogne)return;
+  const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+  const key=W+'x'+H;
+  if(!cache[key]){const P=proj(W,H);cache={[key]:{P,
+    sogne:data.sogne.features.map(f=>path(f.geometry,P)),naboer:data.naboer.features.map(f=>path(f.geometry,P)),kommuner:data.kommuner.features.map(f=>path(f.geometry,P))}}}
+  const C=cache[key],F=data[st.lag].features,D=C[st.lag];
+  let h=C.naboer.map(d=>`<path class="nb" d="${d}"></path>`).join('')+F.map((f,i)=>`<path class="a${st.sel===i?' on':''}" data-i="${i}" d="${D[i]}" fill="${col(val(f.properties))}"></path>`).join('');
+  if(st.lag==='sogne')h+=C.kommuner.map(d=>`<path class="k" d="${d}"></path>`).join('');
+  if(st.vis)h+=steder.filter(s=>st.maal==='alle'||s.type===st.maal).map(s=>{const[x,y]=C.P(s.lon,s.lat);
+    return s.type==='øjenlæge'?`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="#e8590c" stroke="${dark()?'#0d0e18':'#fff'}" stroke-width="1.5" pointer-events="none"></circle>`
+    :`<rect x="${(x-5).toFixed(1)}" y="${(y-5).toFixed(1)}" width="10" height="10" rx="2" fill="${dark()?'#ecebf2':'#14110f'}" stroke="${dark()?'#0d0e18':'#fff'}" stroke-width="1.5" pointer-events="none"></rect>`}).join('');
+  svg.innerHTML=h;
+}
+function legend(){
+  const c=dark()?DARK:LIGHT,lab=['<2','2–4','4–6','6–8','8–10','10–15','15–20','20–25','25+'];
+  document.getElementById('legend').innerHTML=c.map((x,i)=>`<div><i style="background:${x}"></i>${lab[i]}</div>`).join('')+'<div style="flex:0 0 auto;padding-left:8px">km</div>';
+}
+function kpis(){
+  const F=data.sogne.features.map(f=>f.properties),tot=F.reduce((a,p)=>a+p.antal_adresser,0);
+  const m=t=>F.reduce((a,p)=>a+p['gns_'+t]*p.antal_adresser,0)/tot;
+  document.getElementById('kpis').innerHTML=[['alle','Gns. til nærmeste screeningssted'],['øjenlæge','Gns. til nærmeste øjenlæge'],['diabetesambulatorium','Gns. til nærmeste diabetesambulatorium']]
+    .map(([t,l])=>`<div class="kpi"><b>${km(m(t))}</b><span>${l}</span></div>`).join('');
+}
+function table(){
+  const F=data[st.lag].features.map((f,i)=>({i,p:f.properties})).sort((a,b)=>val(b.p)-val(a.p));
+  const mx=val(F[0].p),q=st.q.toLowerCase();
+  document.getElementById('rt').textContent=(st.lag==='sogne'?'Sogne':'Kommuner')+' – '+NAV[st.maal];
+  document.getElementById('tb').innerHTML=F.filter(o=>!q||o.p.navn.toLowerCase().includes(q)).map(o=>
+    `<tr class="row${st.sel===o.i?' on':''}" data-i="${o.i}"><td>${esc(o.p.navn)}<div class="bar" style="width:${(val(o.p)/mx*100).toFixed(1)}%"></div></td><td class="r">${o.p.antal_adresser.toLocaleString('da-DK')}</td><td class="r">${val(o.p).toLocaleString('da-DK',{minimumFractionDigits:1,maximumFractionDigits:1})}</td></tr>`).join('');
+}
+function showTip(i,ev){
+  const p=data[st.lag].features[i].properties,r=fig.getBoundingClientRect();
+  tip.innerHTML=`<b>${esc(p.navn)}</b> <span style="color:var(--mut)">${st.lag==='sogne'?'sogn':'kommune'}</span><br>
+  ${p.antal_adresser.toLocaleString('da-DK')} adresser<br>
+  Nærmeste samlet: <span class="n">${km(p.gns_alle)}</span><br>
+  Øjenlæge: <span class="n">${km(p.gns_øjenlæge)}</span> <span class="n">(maks ${km(p.max_øjenlæge)})</span><br>
+  Diabetesamb.: <span class="n">${km(p.gns_diabetesambulatorium)}</span> <span class="n">(maks ${km(p.max_diabetesambulatorium)})</span>`;
+  let x=ev.clientX-r.left+14,y=ev.clientY-r.top+14;
+  const w=tip.offsetWidth,h=tip.offsetHeight;if(x+w>r.width)x=ev.clientX-r.left-w-14;if(y+h>r.height)y=ev.clientY-r.top-h-14;
+  tip.style.left=Math.max(0,x)+'px';tip.style.top=Math.max(0,y)+'px';tip.style.opacity=1;
+}
+function render(){draw();table();legend()}
+function seg(id,k){const el=document.getElementById(id);el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  st[k]=b.dataset.v;if(k==='lag')st.sel=null;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()})}
+seg('maal','maal');seg('lag','lag');
+document.getElementById('vis').addEventListener('change',e=>{st.vis=e.target.checked;draw()});
+document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;table()});
+svg.addEventListener('mousemove',e=>{const t=e.target.closest('path.a');if(t)showTip(+t.dataset.i,e);else tip.style.opacity=0});
+svg.addEventListener('mouseleave',()=>tip.style.opacity=0);
+svg.addEventListener('click',e=>{const t=e.target.closest('path.a');st.sel=t&&st.sel!==+t.dataset.i?+t.dataset.i:null;if(t)showTip(+t.dataset.i,e);render()});
+document.getElementById('tb').addEventListener('click',e=>{const t=e.target.closest('tr.row');if(!t)return;const i=+t.dataset.i;st.sel=st.sel===i?null:i;render()});
+const ro=new ResizeObserver(draw);ro.observe(svg);
+const mo=new MutationObserver(render);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',render);
+
+const load=document.getElementById('load');
+async function get(f){const r=await fetch(f);if(!r.ok)throw new Error(f+': '+r.status);
+  const rd=r.body.getReader();let n=0,parts=[];for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;load.textContent='Henter kortdata… '+Math.round(n/1024)+' kB'}
+  return JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()))}
+Promise.all([get('kommuner.json'),get('sogne.json'),get('steder.json'),get('naboer.json')]).then(([k,s,p,n])=>{
+  data.kommuner=k;data.sogne=s;steder=p;data.naboer=n;load.textContent='';kpis();render();
+}).catch(e=>{load.textContent='Kortdata kunne ikke hentes: '+e.message});
+}
+</script>
+</body>
+</html>

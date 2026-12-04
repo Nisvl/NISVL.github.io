@@ -1,0 +1,8 @@
+type;navn;adresse;postnr;by;region;x;y;antal_laeger;sor_koder
+diabetesambulatorium;OUH Steno Diabetesamb. 3 (Odense);Kløvervænget 10 3;5000;Odense C;Region Syddanmark;586664;6138190;;683571000016003
+diabetesambulatorium;OUH Medicinsk Ambulatorium M (Svendborg);Baagøes Alle 15;5700;Svendborg;Region Syddanmark;602598;6102164;;486491000016006
+diabetesambulatorium;SLB diabetes/hormonsygdomme, medicinsk ambulatorium(Kolding);Sygehusvej 24;6000;Kolding;Region Syddanmark;530585;6150734;;349091000016008
+diabetesambulatorium;SVS Diabetes og Hormon Ambulatorium (Esbjerg);Finsensgade 35;6700;Esbjerg;Region Syddanmark;465657;6147658;;244641000016001
+diabetesambulatorium;SVS Diabetes og Hormon Ambulatorium (Grindsted);Engparken 1;7200;Grindsted;Region Syddanmark;495497;6178817;;244651000016003
+diabetesambulatorium;SHS Diabetes og Hormonambulatorium (Sønderborg);Sydvang 1;6400;Sønderborg;Region Syddanmark;550344;6085792;;504441000016001
+diabetesambulatorium;SHS Diabetes og Hormonambulatorium (Tønder);Carstensgade 6;6270;Tønder;Region Syddanmark;492039;6088207;;520741000016008
