@@ -13,7 +13,7 @@
    COLOUR and TYPE: hvid grund, blæk #14110f, ultramarin #1d2bd8 som accent, sekventiel blå skala; Spectral + Inter.
    LAYOUT: titel med fund og tre nøgletal, så kort (2/3) og rangliste (1/3); stables under 900px. */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mut:light-dark(#5d5a66,#a3a1ad);
---line:light-dark(#e3e2e8,#262838);--acc:light-dark(#1d2bd8,#8c95ff);--chip:light-dark(#f3f3f7,#171a2a);--edge:light-dark(#ffffff,#0d0e18)}
+--line:light-dark(#e3e2e8,#262838);--acc:light-dark(#1d2bd8,#8c95ff);--chip:light-dark(#f3f3f7,#171a2a);--land:light-dark(#e6e5ea,#23253a);--edge:light-dark(#ffffff,#0d0e18)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -36,6 +36,7 @@ label.chk input{width:18px;height:18px;accent-color:var(--acc)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .fig path.a{stroke:var(--edge);stroke-width:.6;cursor:pointer}
 .fig path.a:hover,.fig path.a.on{stroke:var(--ink);stroke-width:1.6}
+.fig path.nb{fill:var(--land);stroke:var(--edge);stroke-width:.8;pointer-events:none}
 .fig path.k{fill:none;stroke:var(--ink);stroke-opacity:.55;stroke-width:1.1;pointer-events:none}
 .legend{display:flex;flex-wrap:wrap;align-items:flex-end;gap:0;margin:10px 0 4px;font-size:13px;color:var(--mut)}
 .legend div{flex:1 1 0;min-width:34px}.legend i{display:block;height:12px;margin-right:2px}
@@ -86,7 +87,7 @@ input.s{font:16px Inter,sans-serif;width:100%;padding:10px 12px;border:1px solid
   <div>
     <div class="fig" id="fig"><svg id="map" role="img" aria-label="Kort over gennemsnitlig afstand"></svg><div class="tip" id="tip"></div></div>
     <div class="legend" id="legend"></div>
-    <div class="keyrow"><span><i class="dot" style="background:#e8590c"></i>Øjenlæge med ydernummer</span><span><i class="dot" style="background:#14110f;border-radius:2px"></i>Diabetesambulatorium</span><span>Tynde linjer: sogne · kraftige linjer: kommuner</span></div>
+    <div class="keyrow"><span><i class="dot" style="background:#e8590c"></i>Øjenlæge med ydernummer</span><span><i class="dot" style="background:#14110f;border-radius:2px"></i>Diabetesambulatorium</span><span>Tynde linjer: sogne · kraftige linjer: kommuner · gråt: nabo-regioner</span></div>
     <p id="load">Henter kortdata…</p>
   </div>
   <aside>
@@ -137,9 +138,9 @@ function draw(){
   const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
   const key=W+'x'+H;
   if(!cache[key]){const P=proj(W,H);cache={[key]:{P,
-    sogne:data.sogne.features.map(f=>path(f.geometry,P)),kommuner:data.kommuner.features.map(f=>path(f.geometry,P))}}}
+    sogne:data.sogne.features.map(f=>path(f.geometry,P)),naboer:data.naboer.features.map(f=>path(f.geometry,P)),kommuner:data.kommuner.features.map(f=>path(f.geometry,P))}}}
   const C=cache[key],F=data[st.lag].features,D=C[st.lag];
-  let h=F.map((f,i)=>`<path class="a${st.sel===i?' on':''}" data-i="${i}" d="${D[i]}" fill="${col(val(f.properties))}"></path>`).join('');
+  let h=C.naboer.map(d=>`<path class="nb" d="${d}"></path>`).join('')+F.map((f,i)=>`<path class="a${st.sel===i?' on':''}" data-i="${i}" d="${D[i]}" fill="${col(val(f.properties))}"></path>`).join('');
   if(st.lag==='sogne')h+=C.kommuner.map(d=>`<path class="k" d="${d}"></path>`).join('');
   if(st.vis)h+=steder.filter(s=>st.maal==='alle'||s.type===st.maal).map(s=>{const[x,y]=C.P(s.lon,s.lat);
     return s.type==='øjenlæge'?`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="#e8590c" stroke="${dark()?'#0d0e18':'#fff'}" stroke-width="1.5" pointer-events="none"></circle>`
@@ -192,8 +193,8 @@ const load=document.getElementById('load');
 async function get(f){const r=await fetch(f);if(!r.ok)throw new Error(f+': '+r.status);
   const rd=r.body.getReader();let n=0,parts=[];for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;load.textContent='Henter kortdata… '+Math.round(n/1024)+' kB'}
   return JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()))}
-Promise.all([get('kommuner.json'),get('sogne.json'),get('steder.json')]).then(([k,s,p])=>{
-  data.kommuner=k;data.sogne=s;steder=p;load.textContent='';kpis();render();
+Promise.all([get('kommuner.json'),get('sogne.json'),get('steder.json'),get('naboer.json')]).then(([k,s,p,n])=>{
+  data.kommuner=k;data.sogne=s;steder=p;data.naboer=n;load.textContent='';kpis();render();
 }).catch(e=>{load.textContent='Kortdata kunne ikke hentes: '+e.message});
 }
 </script>
