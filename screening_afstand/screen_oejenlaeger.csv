@@ -1,0 +1,210 @@
+type;navn;adresse;postnr;by;region;x;y;antal_laeger;sor_koder
+øjenlæge;Amagerbro Øjenklinik I/S;Amagerbrogade 62 3 th;2300;København S;Region Hovedstaden;726610;6174335;3;1580101000016004,1580101000016004,1634221000016009
+øjenlæge;Øjenlægens Hus;Boulevarden 18A ST 1;9000;Aalborg;Region Nordjylland;555741;6322915;2;1380871000016003,1380871000016003
+øjenlæge;Øjenklinikken Trekroner;Akacielunden 15;4000;Roskilde;Region Sjælland;697139;6171532;1;744171000016008
+øjenlæge;Holbæk øjenklinik;Jernbanevej 16;4300;Holbæk;Region Sjælland;670383;6177730;1;505001000016008
+øjenlæge;Furesø Øjenklinik;Jernbanevej 2 1;3520;Farum;Region Hovedstaden;711300;6190344;1;508721000016009
+øjenlæge;Øjenlæge praksis;Nørregade 4;4100;Ringsted;Region Sjælland;676423;6148004;1;518041000016003
+øjenlæge;Vestjysk Øjenklinik;Apoteker Rasmussens Plads 6E;6880;Tarm;Region Midtjylland;470199;6195879;1;537901000016006
+øjenlæge;Øjenlæge Vibeke Aasholm;Buen 5 ST;6000;Kolding;Region Syddanmark;530262;6149373;1;543621000016000
+øjenlæge;Holstebro Øjenklinik;Østergade 10;7500;Holstebro;Region Midtjylland;476483;6245990;2;544061000016003,544061000016003
+øjenlæge;Speciallægeselskabet Østbyens Øjenklinik;Kystvejen 37B 1;8000;Aarhus C;Region Midtjylland;575418;6224597;1;541671000016002
+øjenlæge;Øjenlæge Stine Jacoby;Ahlgade 30C 1;4300;Holbæk;Region Sjælland;670241;6178000;1;538081000016000
+øjenlæge;Øjenlæge Martin Henriksen;Sct. Nicolai Gade 1 ST th;6200;Aabenraa;Region Syddanmark;526626;6099607;1;577721000016000
+øjenlæge;Øjenlæge Maren Feddersen;Kongevej 56A;6400;Sønderborg;Region Syddanmark;550877;6084950;1;92701000016003
+øjenlæge;Øjenklinikken på Slotsbryggen;Slotsbryggen 18;4800;Nykøbing F;Region Sjælland;684208;6073272;1;610721000016003
+øjenlæge;Strandvejens Øjenklinik;Strandvejen 102B 2 th;2900;Hellerup;Region Hovedstaden;724488;6182162;1;620881000016002
+øjenlæge;Østerbro øjenlæge;Willemoesgade 18 ST tv;2100;København Ø;Region Hovedstaden;725091;6178236;2;624621000016005,624621000016005
+øjenlæge;Hellerup Øjenklinik;Aurehøjvej 2 ST tv;2900;Hellerup;Region Hovedstaden;724370;6182431;1;599821000016008
+øjenlæge;Faaborg Øjenklinik;Kanalvej 4;5600;Faaborg;Region Syddanmark;579267;6105952;1;628391000016008
+øjenlæge;Øjenlæge Christoffer Rud-Sørensen;Karolinegade 3 1;6000;Kolding;Region Syddanmark;529942;6148987;1;629841000016002
+øjenlæge;Øjenlægerne Kennedy Arkaden;John F. Kennedys Plads 1K 4;9000;Aalborg;Region Nordjylland;555723;6322472;1;632161000016001
+øjenlæge;Øjenlægen Vestergade 58;Vestergade 58N 1;8000;Aarhus C;Region Midtjylland;574588;6224311;1;633371000016003
+øjenlæge;Øjenklinikken Smith-Hansen;Slotsgade 27A 1;3400;Hillerød;Region Hovedstaden;706101;6203270;1;636041000016004
+øjenlæge;Øjenklinikken i Kalundborg;Skibbrogade 29;4400;Kalundborg;Region Sjælland;631163;6172363;2;636541000016009,1631821000016005
+øjenlæge;Skive Øjenklinik;Østergade 15B;7800;Skive;Region Midtjylland;501784;6269157;1;637021000016006
+øjenlæge;Øjenlæge Jan Mørkenborg;Havborgvej 8;6710;Esbjerg V;Region Syddanmark;460132;6152639;1;120771000016008
+øjenlæge;Øjenlæge Thomas Storr-Paulsen;Jyllandsgade 79C 2;6700;Esbjerg;Region Syddanmark;465150;6147300;1;637991000016005
+øjenlæge;Øjencenter Maribo;Søndre Boulevard 84 2;4930;Maribo;Region Sjælland;661738;6071639;1;647271000016000
+øjenlæge;Øjenlæge Christoffer Ostri;Nygade 4 4;1164;København K;Region Hovedstaden;724660;6176070;1;650371000016007
+øjenlæge;Odsherred Øjenklinik;Algade 10;4500;Nykøbing Sj;Region Sjælland;666598;6200587;2;650401000016009,650401000016009
+øjenlæge;Vestsjællands Øjenklinik Slagelse;Sdr.Stationsvej 41 KL;4200;Slagelse;Region Sjælland;648485;6142521;1;653191000016001
+øjenlæge;Øjenlæge Sune Dahl;Skt. Anne Plads 4 3;5000;Odense C;Region Syddanmark;587717;6139471;2;668011000016008,101671000016003
+øjenlæge;Nordsjællands Øjenklinik;Slotsgade 34C 2 tv;3400;Hillerød;Region Hovedstaden;706116;6203325;4;669221000016004,1062201000016007,1062201000016007,959861000016001
+øjenlæge;Hovedstadens Øjenklinik;Store Kongensgade 36 4 tv;1264;København K;Region Hovedstaden;725458;6176589;2;644181000016002,708871000016001
+øjenlæge;Øjenlæge Jonas Borup;Nørregade 58 1;7500;Holstebro;Region Midtjylland;476487;6246452;2;673121000016002,1378171000016003
+øjenlæge;Speciallægeselskabet Nynne Luise Blenner Christoffersen;Store Torvegade 54;3700;Rønne;Region Hovedstaden;863552;6121553;1;678001000016000
+øjenlæge;Øjenlæge Kirsten Bjerre;Foldegade 33 1;7100;Vejle;Region Syddanmark;533516;6173491;1;646461000016007
+øjenlæge;Stændertorvets Øjenklinik;Stændertorvet 2 1;4000;Roskilde;Region Sjælland;693844;6170422;1;89891000016007
+øjenlæge;Øjenlægen.nu;Bindeledet 14 ST tv;2880;Bagsværd;Region Hovedstaden;716700;6185026;1;111341000016003
+øjenlæge;Øjenlæge Per Haamann;Vester Voldgade 9 2 tv;1552;København V;Region Hovedstaden;724246;6176040;1;121451000016003
+øjenlæge;Frederikshavn Øjenlægecenter;Hangaardsvej 13 1;9900;Frederikshavn;Region Nordjylland;592077;6367265;1;349511000016009
+øjenlæge;Herlev Øjenklinik v/Lisbet Hjortskov Knudsen;Gammel Klausdalsbrovej 476;2730;Herlev;Region Hovedstaden;714430;6182798;1;353471000016002
+øjenlæge;Øjenklinikken Skt. Clemens;Skt. Clemens Stræde 9;8000;Aarhus C;Region Midtjylland;575063;6224177;1;107161000016007
+øjenlæge;Øjenlæge Morten Engholm Jacobsen;Valdemarsgade 32 2;8000;Aarhus C;Region Midtjylland;574360;6223462;1;352761000016009
+øjenlæge;Speciallægeselskabet øjenklinikken i Grindsted;Jernbanegade 1 1 th;7200;Grindsted;Region Syddanmark;495465;6179099;1;364511000016001
+øjenlæge;Speciallægeselskabet Nørretorvets Øjenklinik;Nørretorv 13 1;7100;Vejle;Region Syddanmark;533728;6174123;1;121881000016005
+øjenlæge;Øjenlæge Ralph Bargum;Skomagergade 24 1 tv;4000;Roskilde;Region Sjælland;693727;6170423;1;121151000016006
+øjenlæge;Horsens Øjenklinik;Borgergade 7 1;8700;Horsens;Region Midtjylland;553434;6191011;1;111541000016006
+øjenlæge;Øjenklinikken Billund;Granvej 2E 1;7190;Billund;Region Syddanmark;506855;6176527;1;112861000016002
+øjenlæge;Øjenklinikken ved Jakob Krogsager;Banegårdspladsen 6B;7400;Herning;Region Midtjylland;498592;6220919;1;113071000016009
+øjenlæge;Ghassan Øjenklinik;Mølleå 1 1;9000;Aalborg;Region Nordjylland;555938;6322891;1;391001000016006
+øjenlæge;Randers Øjenklinik;Dytmærsken 12;8900;Randers C;Region Midtjylland;564034;6257666;1;117421000016007
+øjenlæge;Middelfart Øjenlægeklinik;Jernbanegade 77;5500;Middelfart;Region Syddanmark;546421;6150895;1;433491000016008
+øjenlæge;Øjenlæge Richardt Hansen;Vesterbrogade 12 5 tv;1620;København V;Region Hovedstaden;723856;6175478;1;438071000016006
+øjenlæge;Haderslev øjenklinik;Nørregade 40;6100;Haderslev;Region Syddanmark;531069;6122950;1;441761000016009
+øjenlæge;Øjenlæge Klaus Trier;Tingskiftevej 6;2900;Hellerup;Region Hovedstaden;724509;6181370;1;445831000016007
+øjenlæge;Øjenklinik Fyn;Elmegårdsvej 5;5250;Odense SV;Region Syddanmark;583531;6133130;1;446841000016005
+øjenlæge;Øjenkirurgisk Center Faxe;Præstøvej 78A;4640;Faxe;Region Sjælland;697502;6126898;1;119361000016003
+øjenlæge;Øjenlægerne Glostrup Centrum;Stationsparken 21;2600;Glostrup;Region Hovedstaden;713775;6173680;4;118211000016003,118211000016003,1361291000016008,1530721000016001
+øjenlæge;Øjenlægecenter Viborg;Tingvej 15B 1;8800;Viborg;Region Midtjylland;524847;6256939;1;109751000016004
+øjenlæge;Speciallægeselskabet Jens Thygesen;Falkenborggården 1;3600;Frederikssund;Region Hovedstaden;691885;6192442;2;116271000016007,1474801000016000
+øjenlæge;Odder Øjenklinik;Holsteinsgade 11C;8300;Odder;Region Midtjylland;571651;6203475;1;356391000016000
+øjenlæge;Øjenklinikken Aros;Østergade 9 3;8000;Aarhus C;Region Midtjylland;574892;6223915;1;353571000016001
+øjenlæge;Retinalyze;Bernstorffsvej 20C 3;2900;Hellerup;Region Hovedstaden;723344;6181481;1;456881000016002
+øjenlæge;Øjenklinikken i Silkeborg;Godthåbsvej 4;8600;Silkeborg;Region Midtjylland;534248;6225260;1;458761000016003
+øjenlæge;Øjenklinikken Kastrup;Saltværksvej 168 1;2770;Kastrup;Region Hovedstaden;727862;6171474;1;425451000016001
+øjenlæge;Øjenlæge Søren Vinter;Tværgade 9;8600;Silkeborg;Region Midtjylland;534023;6224911;1;464851000016006
+øjenlæge;Ikast Øjenklinik;Danmarksgade 5C;7430;Ikast;Region Midtjylland;509907;6221523;2;117511000016004,117511000016004
+øjenlæge;Øjenklinikken Domhusgade;Domhusgade 22E;6000;Kolding;Region Syddanmark;530404;6148751;1;101331000016007
+øjenlæge;Øjenlæge Poul Grøn;Gammeltorp 2;7700;Thisted;Region Nordjylland;479481;6312589;1;102111000016008
+øjenlæge;Øjenklinikken i Søborg v. Øjenlæge Charlotte Lund-Andersen;Søborg Hovedgade 201 1;2860;Søborg;Region Hovedstaden;719529;6182891;1;102221000016006
+øjenlæge;Øjenklinikken;Jyllandsgade 20 3;7000;Fredericia;Region Syddanmark;547809;6157989;2;102401000016000,1467451000016001
+øjenlæge;Øjenklinikken Filosoffen;Filosofgangen 10;5000;Odense C;Region Syddanmark;587773;6139385;1;104631000016002
+øjenlæge;Øjenklinikken v/Tine Engell;Købmagergade 67 2;1150;København K;Region Hovedstaden;724702;6176491;1;109271000016002
+øjenlæge;Øjenlæge Bruno Battistini;Hovedvejen 158 1;2600;Glostrup;Region Hovedstaden;713147;6174080;1;113901000016004
+øjenlæge;Øjenlæge Chris Lisle;Nørregade 18B 1 th;7100;Vejle;Region Syddanmark;533612;6173983;1;114631000016000
+øjenlæge;Øjenlæge Anders Ulrich Hansen;Vestergade 12 3;5000;Odense C;Region Syddanmark;587860;6139735;1;114891000016003
+øjenlæge;Øjenklinikken Ringkøbing;Nørredige 9;6950;Ringkøbing;Region Midtjylland;453436;6216499;1;117661000016003
+øjenlæge;Øjenlæge Lars Loumann Knudsen;Olof Palmes Allé 40 ST th;8200;Aarhus N;Region Midtjylland;573564;6227838;1;117811000016001
+øjenlæge;Bjerringbro Øjenklinik;Torvegade 10U;8850;Bjerringbro;Region Midtjylland;540608;6248183;1;118081000016003
+øjenlæge;Per Flesner;Lille Gråbrødrestræde 1 ST th;5000;Odense C;Region Syddanmark;587828;6139781;2;118401000016001,1439601000016003
+øjenlæge;Skanderborg Øjenklinik;Adelgade 78 3 tv;8660;Skanderborg;Region Midtjylland;558077;6210269;2;119151000016003,119151000016003
+øjenlæge;Speciallæge Inge Stendevad Nielsen;Nordre Strandvej 7;8240;Risskov;Region Midtjylland;576934;6228039;1;119481000016002
+øjenlæge;Speciallæge Ane Stresino;Biografgade 3 3  Skejbyvej 127;8900;Randers C;Region Midtjylland;563959;6258125;1;120841000016009
+øjenlæge;Østerbro Øjenklinik;Østerbrogade 196 5;2100;København Ø;Region Hovedstaden;724770;6179781;1;120931000016009
+øjenlæge;Vedbæk øjenklinik;Olesvej 12;2950;Vedbæk;Region Hovedstaden;723219;6195141;1;739991000016009
+øjenlæge;Øjenklinikken Skovshoved;Strandvejen 255;2920;Charlottenlund;Region Hovedstaden;725499;6184832;1;802051000016000
+øjenlæge;Koolguard;Blegdamsvej 9;2100;København Ø;Region Hovedstaden;724134;6178009;1;858931000016003
+øjenlæge;Hanne Jensen;Schioldannsvej 31;2920;Charlottenlund;Region Hovedstaden;724738;6185441;1;880741000016004
+øjenlæge;Auga Eye Center;Amagerbrogade 242;2300;København S;Region Hovedstaden;727431;6172539;4;735031000016009,735031000016009,1517191000016006,1517191000016006
+øjenlæge;Tønder Øjenklinik;Carstensgade 6 1;6270;Tønder;Region Syddanmark;492039;6088207;1;889451000016002
+øjenlæge;Øjenlæge Magdalena Dobija Karon;Hoskiærsvej 17 2;4900;Nakskov;Region Sjælland;637822;6078359;1;488311000016005
+øjenlæge;Øjenlægernes Hus;Store Kannikestræde 16;1169;København K;Region Hovedstaden;724691;6176284;1;105671000016001
+øjenlæge;Øjenlæge Karsten Ring;Lærkevænget 2;4760;Vordingborg;Region Sjælland;686652;6099223;1;913631000016000
+øjenlæge;Sydsjællands Øjenklinik;Algade 59B 2 th;4760;Vordingborg;Region Sjælland;685845;6099823;1;924351000016009
+øjenlæge;Øjenlæge Thomas Ege Nielsen;Århusvej 67;8960;Randers SØ;Region Midtjylland;564633;6255994;2;378701000016005,1425821000016007
+øjenlæge;Øjenklinikken Vesterbro;Vesterbro 63 1 tv;9000;Aalborg;Region Nordjylland;555497;6323037;1;926001000016004
+øjenlæge;Øjenklinikken Mors;Strandparken 48;7900;Nykøbing M;Region Nordjylland;491938;6296022;1;961091000016008
+øjenlæge;Øjenklinikken Hestetorvet;Hestetorvet 8;4000;Roskilde;Region Sjælland;694352;6170369;1;988251000016000
+øjenlæge;Øjenlæge Louise Hillerup;Østergade 24B 2 tv;1100;København K;Region Hovedstaden;725227;6176345;1;991421000016004
+øjenlæge;Øjenklinikken Diakonissestiftelsen;Peter Bangs Vej 7A;2000;Frederiksberg;Region Hovedstaden;721130;6175904;3;544441000016005,544441000016005,702451000016009
+øjenlæge;Sundt Syn;Ndr.Stationsvej 14;4200;Slagelse;Region Sjælland;648668;6142746;1;1021881000016000
+øjenlæge;Øjenklinikken Speciallæge Kim Kamp Børme;Lykkebækvej 14 ST th;4600;Køge;Region Sjælland;699894;6152693;3;703131000016000,703661000016001,1182031000016002
+øjenlæge;Hillerød Øjenklinik;Rønnealle 41;3450;Allerød;Region Hovedstaden;709476;6197217;3;1046031000016002,1580691000016003,1580691000016003
+øjenlæge;Holbæk ØjenCenter Aps;Stenhusvej 35;4300;Holbæk;Region Sjælland;668616;6177259;2;1060411000016007,1634231000016006
+øjenlæge;Hvidovre Øjenklinik v/Øjenlæge Peter Kofoed;Hvidovrevej 137 1 tv;2650;Hvidovre;Region Hovedstaden;718609;6173022;1;540231000016008
+øjenlæge;Jacobsens Øjenklinik;Østergade 11B;5492;Vissenbjerg;Region Syddanmark;572045;6138233;1;1071991000016008
+øjenlæge;Øjenlæge Aurore Mensah;Dronningensgade 3F ST;1420;København K;Region Hovedstaden;725684;6175233;1;1110021000016002
+øjenlæge;Øjenklinikken v/Carsten Edmund;Tom Kristensens Vej 26 6;2300;København S;Region Hovedstaden;725647;6174185;1;730551000016002
+øjenlæge;Øjenlæge Neel Gerner;Østbanegade 17 KL tv;2100;København Ø;Region Hovedstaden;725608;6177973;1;107971000016000
+øjenlæge;Københavns Øjen-og Skeleklinik;Jægersborgvej 66A 2 th;2800;Kgs. Lyngby;Region Hovedstaden;720765;6185460;2;111751000016001,111751000016001
+øjenlæge;Øjenlæge Nicolai Christian Sjö;Grønnegade 3 1;1107;København K;Region Hovedstaden;725214;6176408;1;575961000016004
+øjenlæge;Aabenraa Øjenklinik;Kallemosen 16;6200;Aabenraa;Region Syddanmark;526687;6098169;2;1162811000016000,1378191000016004
+øjenlæge;Privatøjenlægen;Galionsvej 60;1437;København K;Region Hovedstaden;726462;6176448;1;378981000016004
+øjenlæge;Klinik for Tørre Øjne;Præstøvej 78 ST;4640;Faxe;Region Sjælland;697460;6126915;2;1170081000016006,1170081000016006
+øjenlæge;City Eye Clinic v. Martin Vinten;Vimmelskaftet 41A 2 mf;1161;København K;Region Hovedstaden;724787;6176095;1;989971000016008
+øjenlæge;Øjenklinikken Hørsholm;Usserød Kongevej 93;2970;Hørsholm;Region Hovedstaden;718585;6199500;1;1173171000016004
+øjenlæge;Grenaa Øjenklinik;Nørregade 12 1 th;8500;Grenaa;Region Midtjylland;615828;6253772;1;1168161000016007
+øjenlæge;Øjenlæge Benedicte Sand;Hunderupvej 160;5230;Odense M;Region Syddanmark;588034;6137782;1;101301000016003
+øjenlæge;Scandinavian Eye Center, Århus;Ryesgade 12;8000;Aarhus C;Region Midtjylland;574846;6223680;1;1191751000016000
+øjenlæge;Vendsyssel Øjenklinik Aalborg;Slotsgade 27 1;9000;Aalborg;Region Nordjylland;556128;6323170;1;1072271000016006
+øjenlæge;Øjenklinikken Vejen;Jacob Gades Alle 5 1 th;6600;Vejen;Region Syddanmark;507863;6147442;1;109691000016000
+øjenlæge;Gribskov Øjenklinik,Gribskov Lægecenter;Tisvildevej 28;3210;Vejby;Region Hovedstaden;694042;6217341;3;1202491000016007,1202491000016007,1451251000016004
+øjenlæge;Øjenklinikken Bornholm ved Friis og Correll;Toftelunden 1B;3790;Hasle;Region Hovedstaden;863737;6129767;2;1206541000016004,1206541000016004
+øjenlæge;Øjenlæge Susanne Tvede Andersen;Nørregade 8;4100;Ringsted;Region Sjælland;676417;6148037;2;649331000016004,983871000016000
+øjenlæge;Flemming Krebs Sørensen;H I Biesgade 9;9500;Hobro;Region Nordjylland;548832;6277527;1;100251000016004
+øjenlæge;Øjenklinikken i Nyborg;Adelgade 3 1 tv;5800;Nyborg;Region Syddanmark;613769;6130868;1;109301000016004
+øjenlæge;Øjenklinikken Nytorv;Nytorv 1 ST th;8800;Viborg;Region Midtjylland;525222;6256327;1;637051000016003
+øjenlæge;Spec.Lægeselsk. Jørn Wegener;Albani Torv 5;5000;Odense C;Region Syddanmark;588085;6139733;1;101361000016004
+øjenlæge;Øjenklinik Sønderjylland;Clausensvej 25   Sundhedscenter;6100;Haderslev;Region Syddanmark;530665;6123414;1;392441000016005
+øjenlæge;Øjenlæge Jens Lindegaard;Østergade 27 4;1100;København K;Region Hovedstaden;725214;6176227;1;623061000016008
+øjenlæge;Øjenklinikken Profylax;Groskenstræde 4;3000;Helsingør;Region Hovedstaden;724954;6216070;1;100801000016004
+øjenlæge;Øjenklinikken Knutzen;Storegade 31 1 th;6700;Esbjerg;Region Syddanmark;466253;6147352;1;1289481000016002
+øjenlæge;Øjenklinikken Ramsherred;Ramsherred 19A;4700;Næstved;Region Sjælland;675553;6123963;1;1291391000016007
+øjenlæge;ElkjærConsult;Tyrrestrupvej 2;8270;Højbjerg;Region Midtjylland;573471;6219878;1;1312961000016003
+øjenlæge;Copenhagen Eye Clinic;Paulas Passage 4;1799;København V;Region Hovedstaden;722112;6174665;1;1319261000016004
+øjenlæge;Øjenhospitalet Danmark;Jægersborg Alle 14 1;2920;Charlottenlund;Region Hovedstaden;724121;6184439;1;465371000016007
+øjenlæge;LIREMA ØJENKLINIK;Trommesalen 2;1614;København V;Region Hovedstaden;723903;6175560;2;1332741000016007,1332741000016007
+øjenlæge;Nyt Syn Farum;Farum Hovedgade 11 1  Nyt Syn Farum;3520;Farum;Region Hovedstaden;711248;6190346;1;1095831000016006
+øjenlæge;Øjenklinikken Havneparken Vejle;Havneparken 2 1;7100;Vejle;Region Syddanmark;533935;6173546;1;1268271000016009
+øjenlæge;Aalborg Øjenklinik;Vesterbro 101 1;9000;Aalborg;Region Nordjylland;555592;6323414;1;1302761000016003
+øjenlæge;Kongevejsklinikken;Kongevej 63;6400;Sønderborg;Region Syddanmark;550826;6084538;1;446121000016006
+øjenlæge;Øjenlæge Jesper Mehlsen;Borgergade 70 ST tv;6700;Esbjerg;Region Syddanmark;465057;6146739;1;670981000016006
+øjenlæge;PKJ_øje;Attemosevej 30;2840;Holte;Region Hovedstaden;719861;6190882;1;1359971000016007
+øjenlæge;Memira Øjenlæge Århus;Margrethepladsen 2;8000;Aarhus C;Region Midtjylland;574358;6223724;1;1276821000016002
+øjenlæge;Øjenkirurgisk Klinik Aarhus;Lystrupvej 23;8240;Risskov;Region Midtjylland;576704;6229361;2;1369291000016007,1369291000016007
+øjenlæge;Konsulent i Øjensygdomme Peter Jakobsen;Stokrosevej 9;7800;Skive;Region Midtjylland;502205;6270998;1;670011000016000
+øjenlæge;Boulevardens øjenklinik;John F. Kennedys Plads 45 ST th;9000;Aalborg;Region Nordjylland;555754;6322515;1;1383901000016007
+øjenlæge;OLCEA - Odense;Jernbanegade 16 4;5000;Odense C;Region Syddanmark;587725;6139832;1;1378891000016006
+øjenlæge;Øjenlægernes Center, OLCEA, Aarhus;Ferdinand Sallings Stræde 2 1;8000;Aarhus C;Region Midtjylland;575013;6223885;1;646221000016002
+øjenlæge;Memira Øjenlæge Kolding;Gråbrødregade 6;6000;Kolding;Region Syddanmark;530105;6149371;2;1220981000016005,1095891000016007
+øjenlæge;Memira Øjenlæge Ålborg;Vestre Havnepromenade 9;9000;Aalborg;Region Nordjylland;555394;6323844;2;1221001000016006,1096051000016003
+øjenlæge;Sjællands øjenklinik;Banevej 7;4180;Sorø;Region Sjælland;662506;6144479;3;1398821000016004,1511631000016009,1511631000016009
+øjenlæge;Øjenklinik Lundberg;Kongensgade 31B 2;5000;Odense C;Region Syddanmark;587505;6139802;1;1181501000016006
+øjenlæge;Himmerland Øjenklinik;Banegårdsvej 2 ST;9600;Aars;Region Nordjylland;531261;6295554;1;1385021000016002
+øjenlæge;Brillefri;Rådhuspladsen 59 3;1550;København;Region Hovedstaden;724507;6175808;2;1399501000016001,372571000016007
+øjenlæge;Øjenlæge Morten Bøgelund Larsen;Bygmestervej 29;5750;Ringe;Region Syddanmark;594410;6122874;1;1412411000016002
+øjenlæge;Øjenklinikken v/ Jesper Bregnhøj;Boulevarden 30 3;9000;Aalborg;Region Nordjylland;555703;6322768;1;1419891000016003
+øjenlæge;Øjenklinikken Syn;Birkedalsvej 35A 1 40;3000;Helsingør;Region Hovedstaden;722432;6213986;1;1369071000016002
+øjenlæge;Øjenklinikken Holmgaard;Lyngby Hovedgade 27 4 th;2800;Kongens Lyngby;Region Hovedstaden;719682;6186207;1;1424761000016009
+øjenlæge;Næstved Øjenklinik;Næstved Storcenter 5 1 57a;4700;Næstved;Region Sjælland;676650;6126596;1;1421581000016009
+øjenlæge;Scandinavian Eye Center, Hellerup;Hans Bekkevolds Alle 7;2900;Hellerup;Region Hovedstaden;724785;6181638;2;617941000016006,1463111000016002
+øjenlæge;OLCEA - Tønder;Carstensgade 17 2;6270;Tønder;Region Syddanmark;492122;6088235;1;1439581000016005
+øjenlæge;Øjencenter Nord Sæby;Vestergade 6;9300;Sæby;Region Nordjylland;591227;6355597;1;1431781000016001
+øjenlæge;Øjenlæge Henrik Vorum;Nørrebro 12;9800;Hjørring;Region Nordjylland;559100;6369475;2;1437811000016005,1578321000016002
+øjenlæge;Øjenklinikken Ribe;Tycho Brahes Vej 4;6760;Ribe;Region Syddanmark;486319;6134145;1;1438421000016003
+øjenlæge;Specialeklinikken Centralen - øjenlæge Ayhan Kole;Provstejorden 18 1 tv;9000;Aalborg;Region Nordjylland;555176;6320980;1;1437371000016009
+øjenlæge;Aarhus Øjenklinik;Banegårdspladsen 4 3;8000;Aarhus C;Region Midtjylland;574863;6223536;1;1439741000016006
+øjenlæge;Ishøj Øjenklinik;Ishøj Store Torv 20 4;2635;Ishøj;Region Hovedstaden;711340;6168245;1;1446691000016003
+øjenlæge;Oculus Øjencenter;Strandvejen 64K 1;2900;Hellerup;Region Hovedstaden;724595;6181551;1;1421831000016007
+øjenlæge;Øjenklinikken Storebælt;Storebæltsvej 2;4220;Korsør;Region Sjælland;635369;6136577;1;1478071000016008
+øjenlæge;Øresund Øjenklinik;Murergade 5M;3000;Helsingør;Region Hovedstaden;724617;6215652;2;1468911000016009,1468911000016009
+øjenlæge;Øjenklinikken Kårstad & Møller;Sædding Strandvej 21;6710;Esbjerg V;Region Syddanmark;462519;6149586;2;1474331000016001,1474331000016001
+øjenlæge;Vendsyssel Øjenklinik;Tolstrupvej 91 1;9700;Brønderslev;Region Nordjylland;556689;6349428;2;619611000016009,619611000016009
+øjenlæge;Øjenlæge Susan Arac;Toftegårds Plads 2 3 th;2500;Valby;Region Hovedstaden;721262;6174070;1;1488341000016006
+øjenlæge;Sønderborg Øjenklinik;Lindevang 10 ST th;6400;Sønderborg;Region Syddanmark;550646;6085819;1;1492851000016000
+øjenlæge;Greve Øjenklinik;Over Bølgen 2C 1;2670;Greve;Region Sjælland;709593;6166423;1;1503561000016004
+øjenlæge;Vesti Nielsen Øjenklinik;Nybrogade 32 3;1203;København K;Region Hovedstaden;724786;6175813;1;1509701000016007
+øjenlæge;Memira Svendborg;Kattesundet 4;5700;Svendborg;Region Syddanmark;602783;6102584;1;1515221000016006
+øjenlæge;Memira Aarhus;Skejbyparken 154;8200;Aarhus N;Region Midtjylland;573755;6228470;1;1096071000016005
+øjenlæge;Memira Esbjerg;Exnersgade 20   Broen Shopping, etage G;6700;Esbjerg;Region Syddanmark;465795;6146758;1;1095811000016000
+øjenlæge;Memira København;Banegårdspladsen 1 1  Panoptikonbygningen;1570;København V;Region Hovedstaden;724105;6175566;1;1095911000016005
+øjenlæge;Memira Maribo;Østergade 4   M. Knudsen Optik;4930;Maribo;Region Sjælland;660975;6072581;1;1095931000016004
+øjenlæge;Memira Næstved;Torvestræde 5   Nyt Syn Jesper's Optik Næstved;4700;Næstved;Region Sjælland;675492;6123897;1;1095951000016009
+øjenlæge;Memira Odense;Hjallesevej 199;5230;Odense M;Region Syddanmark;588453;6137467;1;1095971000016002
+øjenlæge;Memira Roskilde;Ringstedgade 18 1;4000;Roskilde;Region Sjælland;693591;6170244;1;1095991000016003
+øjenlæge;Memira Viborg;Vestergade 10;8800;Viborg;Region Midtjylland;525125;6256295;1;1096031000016008
+øjenlæge;Holfort Eye;Ingeborgvej 26;2900;Hellerup;Region Hovedstaden;723632;6183537;1;1517361000016000
+øjenlæge;Eyeclinic;Rungsted Bytorv 5;2960;Rungsted Kyst;Region Hovedstaden;720629;6198735;1;1524511000016006
+øjenlæge;Øjenklinikken Guldborgsund;Havnegade 2 2 tv;4800;Nykøbing F;Region Sjælland;684408;6072356;2;1489981000016008,1566741000016004
+øjenlæge;Copenhagen Eye Institute;Kejsergade 2 2;1155;København K;Region Hovedstaden;724781;6176273;1;1511131000016000
+øjenlæge;POUL BJERAGER;Gråbrødre Plads 4 4;5000;Odense C;Region Syddanmark;587790;6139776;1;101141000016002
+øjenlæge;Auga Eye Center;Norgesmindevej 25;2900;Hellerup;Region Hovedstaden;724284;6181293;1;1533551000016005
+øjenlæge;Hanne Julian Consult;Schimmelmannsvej 36;2920;Charlottenlund;Region Hovedstaden;724559;6185972;1;1535411000016006
+øjenlæge;Byens Øjenklinik;Levysgade 12 2 th;8700;Horsens;Region Midtjylland;552826;6191065;1;118701000016008
+øjenlæge;Øjenlæge Peter Thornval;Slotsgade 4 1 1;8900;Randers C;Region Midtjylland;563996;6257846;4;1556371000016002,1433411000016001,1433411000016001,1649591000016006
+øjenlæge;Øjenlægernes Center;Hans Edvard Teglers Vej 3 2;2920;Charlottenlund;Region Hovedstaden;723927;6184565;1;441951000016008
+øjenlæge;Lyngby Øjenklinik;Lyngby Hovedgade 57D;2800;Kongens Lyngby;Region Hovedstaden;719971;6185854;2;1585121000016001,1585121000016001
+øjenlæge;Danske Speciallæger Slagelse;Rådhuspladsen 9 ST 6;4200;Slagelse;Region Sjælland;649148;6142417;1;1622861000016005
+øjenlæge;Øjenlæge Birgitte Haargaard;Klampenborgvej 232 2;2800;Kongens Lyngby;Region Hovedstaden;719917;6186208;1;1120521000016001
+øjenlæge;Øjencenter Nord;Nørrebro 12;9800;Hjørring;Region Nordjylland;559098;6369474;2;739801000016005,739801000016005
+øjenlæge;Midtjyske Øjenklinik;Søndergade 5 1;7400;Herning;Region Midtjylland;498517;6221174;1;1419931000016006
+øjenlæge;Scandinavian Eye Consulting;Ryvej 26;2830;Virum;Region Hovedstaden;717094;6189331;1;1584541000016001
+øjenlæge;ISO-D;Violvej 20;8240;Risskov;Region Midtjylland;577203;6228546;1;1564391000016003
+øjenlæge;Øjenklinik Fredensvej;Fredensvej 5;2750;Ballerup;Region Hovedstaden;711095;6181567;1;114601000016009
+øjenlæge;Øjenklinikken Hobro;Adelgade 8 ST;9500;Hobro;Region Nordjylland;548653;6277643;1;1588901000016004
+øjenlæge;Lillebælt Øjenklinik ApS;Landlystvej 1;7000;Fredericia;Region Syddanmark;545219;6155606;1;1635291000016006
+øjenlæge;SDE, lægekonsulent oftalmolog;Amagerfælledvej 3 1 th;2300;København S;Region Hovedstaden;726128;6175017;1;1657421000016001
+øjenlæge;Øjenkirurgisk Klinik;Enggårdstoften 109;7120;Vejle Øst;Region Syddanmark;540340;6177778;1;1657571000016001
+øjenlæge;Svendborg;Klosterstræde 2 4 (koord. fra Klosterstræde 2A);5700;Svendborg;Region Syddanmark;602905;6102542;1;536881000016005
