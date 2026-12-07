@@ -11,7 +11,7 @@ typer = sorted({s["type"] for s in steder})
 S = np.array([[float(s["x"]), float(s["y"])] for s in steder])
 print("steder:", {t: sum(s["type"] == t for s in steder) for t in typer}, file=sys.stderr)
 
-adr = list(csv.DictReader(open("adresser_sdk.csv", encoding="utf-8"), delimiter=";"))
+adr = list(csv.DictReader(open(sys.argv[1] if len(sys.argv)>1 else "adresser_sdk.csv", encoding="utf-8"), delimiter=";"))
 A = np.array([[float(a["x"]), float(a["y"])] for a in adr])
 
 def naermest(mask):
@@ -28,7 +28,7 @@ def naermest(mask):
 res = {t: naermest(np.array([s["type"] == t for s in steder])) for t in typer}
 res["alle"] = naermest(np.ones(len(steder), bool))
 
-with open("afstand_screening_sdk.csv", "w", newline="", encoding="utf-8-sig") as f:
+with open(sys.argv[2] if len(sys.argv)>2 else "afstand_screening_sdk.csv", "w", newline="", encoding="utf-8-sig") as f:
     w = csv.writer(f, delimiter=";")
     head = ["husnummer_id", "adresse", "kommunekode", "kommune", "x", "y"]
     for t in typer + ["alle"]:

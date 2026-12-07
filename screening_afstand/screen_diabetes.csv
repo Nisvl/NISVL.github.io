@@ -1,8 +1,43 @@
-type;navn;adresse;postnr;by;region;x;y;antal_laeger;sor_koder
-diabetesambulatorium;OUH Steno Diabetesamb. 3 (Odense);Kløvervænget 10 3;5000;Odense C;Region Syddanmark;586664;6138190;;683571000016003
-diabetesambulatorium;OUH Medicinsk Ambulatorium M (Svendborg);Baagøes Alle 15;5700;Svendborg;Region Syddanmark;602598;6102164;;486491000016006
-diabetesambulatorium;SLB diabetes/hormonsygdomme, medicinsk ambulatorium(Kolding);Sygehusvej 24;6000;Kolding;Region Syddanmark;530585;6150734;;349091000016008
-diabetesambulatorium;SVS Diabetes og Hormon Ambulatorium (Esbjerg);Finsensgade 35;6700;Esbjerg;Region Syddanmark;465657;6147658;;244641000016001
-diabetesambulatorium;SVS Diabetes og Hormon Ambulatorium (Grindsted);Engparken 1;7200;Grindsted;Region Syddanmark;495497;6178817;;244651000016003
-diabetesambulatorium;SHS Diabetes og Hormonambulatorium (Sønderborg);Sydvang 1;6400;Sønderborg;Region Syddanmark;550344;6085792;;504441000016001
-diabetesambulatorium;SHS Diabetes og Hormonambulatorium (Tønder);Carstensgade 6;6270;Tønder;Region Syddanmark;492039;6088207;;520741000016008
+type;navn;adresse;postnr;by;region;x;y;sygehus;sor_kode
+diabetesambulatorium;Hormon- og Stofskiftesygdomme, klinik, AMH;Italiensvej 1 1  03;2300;København S;Region Hovedstaden;727751;6173617;Amager og Hvidovre Hospital;1520311000016008
+diabetesambulatorium;Medicinsk Enhed/endokrinologi;Kettegård Alle 36;2650;Hvidovre;Region Hovedstaden;717914;6172307;Amager og Hvidovre Hospital;259341000016007
+diabetesambulatorium;Endokrinologisk ambulatorium I;Bispebjerg Bakke 23;2400;København NV;Region Hovedstaden;722481;6179730;Bispebjerg og Frederiksberg Hospital;258121000016006
+diabetesambulatorium;Endokrin. Amb.;Ullasvej 8 ST  Opgang A;3700;Rønne;Region Hovedstaden;864078;6119870;Bornholms Hospital;629061000016006
+diabetesambulatorium;Hormon- og Stofskiftesygdomme, klinik 1;Borgmester Ib Juuls Vej 1 1;2730;Herlev;Region Hovedstaden;716210;6181508;Herlev og Gentofte Hospital;347851000016000
+diabetesambulatorium;SH Endokrinologisk Afd., amb.;Birkedalsvej 35A   Hovedindgangen;3000;Helsingør;Region Hovedstaden;722432;6213986;Hospitalerne i Nordsjælland;989271000016001
+diabetesambulatorium;HI Endokrinologisk Afd., amb.;Dyrehavevej 29;3400;Hillerød;Region Hovedstaden;707711;6203427;Hospitalerne i Nordsjælland;989241000016005
+diabetesambulatorium;FS Endokrinologisk Afd., amb.;Frederikssundsvej 30;3600;Frederikssund;Region Hovedstaden;693136;6193557;Hospitalerne i Nordsjælland;989261000016006
+diabetesambulatorium;Nyre- og Hormonsygdomme, klinik BFH 5101FH10;Nordre Fasanvej 57   Vej 10, Indgang 4, stuen;2000;Frederiksberg;Region Hovedstaden;721576;6176669;Rigshospitalet;252481000016000
+diabetesambulatorium;Afdeling for Nyre- og Hormonsygdomme, P;Blegdamsvej 9;2100;København Ø;Region Hovedstaden;724134;6178009;Rigshospitalet;252441000016006
+diabetesambulatorium;Afdeling for Diabetesbehandling;Borgmester Ib Juuls Vej 83;2730;Herlev;Region Hovedstaden;716032;6181469;Steno Diabetes Center Copenhagen;641801000016004
+diabetesambulatorium;Steno Diabetes Center Aarhus - Voksne;Palle Juul-Jensens Boulevard 11;8200;Aarhus N;Region Midtjylland;572547;6227854;Aarhus Universitetshospital;1647831000016003
+diabetesambulatorium;Klinik for Diabetes og Hormonsygdomme - Skive;Resenvej 25;7800;Skive;Region Midtjylland;501777;6269838;Hospitalsenhed Midt;1416371000016000
+diabetesambulatorium;Klinik for Diabetes og Hormonsygdomme - Silkeborg;Falkevej 1A;8600;Silkeborg;Region Midtjylland;534744;6225147;Hospitalsenhed Midt;1416361000016005
+diabetesambulatorium;Klinik for Diabetes og Hormonsygdomme - HEM;Heibergs Alle 5A;8800;Viborg;Region Midtjylland;524906;6255668;Hospitalsenhed Midt;1416191000016004
+diabetesambulatorium;Klinik for Diabetes og Hormonsygdomme Gødstrup - RHG;Hospitalsparken 15;7400;Herning;Region Midtjylland;493199;6223560;Regionshospitalet Gødstrup;900351000016008
+diabetesambulatorium;Klinik for Diabetes og Hormonsygdomme CfS Holstebro - RHG;Stationsvej 35;7500;Holstebro;Region Midtjylland;476707;6247465;Regionshospitalet Gødstrup;900701000016006
+diabetesambulatorium;Medicinsk Klinik, Hormon- og Stofskiftesygdomme, Skanderborg;Sygehusvej 7;8660;Skanderborg;Region Midtjylland;557860;6210249;Regionshospitalet Horsens;466421000016006
+diabetesambulatorium;Medicinsk Klinik, Diabetes;Strandpromenaden 35A (koord. fra 35Y);8700;Horsens;Region Midtjylland;554773;6191252;Regionshospitalet Horsens;
+diabetesambulatorium;Klinik for Diabetes og Hormonsygdomme - GSH;Sygehusvej 17;8500;Grenaa;Region Midtjylland;614931;6254173;Regionshospitalet Randers;696281000016007
+diabetesambulatorium;Klinik for Diabetes og Hormonsygdomme - Randers;Skovlyvej 15;8930;Randers NØ;Region Midtjylland;564698;6258947;Regionshospitalet Randers;353301000016000
+diabetesambulatorium;Alb Ambulatorieområde for Diabetes og Hormonsygdomme;Hospitalsbyen 4   Diabeteshuset N, Indgang 7;9260;Gistrup;Region Nordjylland;560743;6319086;Aalborg Universitetshospital;275701000016009
+diabetesambulatorium;Thy Med. Endokrinologisk Amb.;Højtoftevej 2;7700;Thisted;Region Nordjylland;481507;6312641;Aalborg Universitetshospital, Thisted;515431000016009
+diabetesambulatorium;Hjr Diabetes og Hormonsygdomme Ambulatorium;Bispensgade 37;9800;Hjørring;Region Nordjylland;559834;6368092;Regionshospital Nordjylland;1065581000016006
+diabetesambulatorium;Frh Diabetes og Hormonsygdomme Amb;Barfredsvej 83;9900;Frederikshavn;Region Nordjylland;592022;6368123;Regionshospital Nordjylland;1189231000016000
+diabetesambulatorium;SLA Endokrinologisk Afd.;Ingemannsvej 18;4200;Slagelse;Region Sjælland;649803;6142169;Region Sjællands Sygehusvæsen;968801000016003
+diabetesambulatorium;HOL Endokrinologisk Afd.;Smedelundsgade 60;4300;Holbæk;Region Sjælland;670700;6177303;Region Sjællands Sygehusvæsen;1347671000016006
+diabetesambulatorium;HOL Endokrin. Amb., Kalundb.;Nørre Alle 31;4400;Kalundborg;Region Sjælland;632019;6172884;Region Sjællands Sygehusvæsen;1347761000016009
+diabetesambulatorium;KOE Endokrinologisk Amb.;Lykkebækvej 1;4600;Køge;Region Sjælland;700073;6152465;Region Sjællands Sygehusvæsen;225361000016005
+diabetesambulatorium;Endokrinologisk Amb., EHO;Ringstedgade 37 2;4700;Næstved;Region Sjælland;675422;6124469;Region Sjællands Sygehusvæsen;1126741000016001
+diabetesambulatorium;NFS Endokrinologisk Amb.;Ejegodvej 47;4800;Nykøbing F;Region Sjælland;684022;6074028;Region Sjællands Sygehusvæsen;230831000016001
+diabetesambulatorium;Diabetes Amb., Nakskov, NFS;Hoskiærsvej 17 2  Bygning 15, Indgang A;4900;Nakskov;Region Sjælland;637822;6078359;Region Sjællands Sygehusvæsen;483161000016002
+diabetesambulatorium;SVS Diabetes og Hormon Ambulatorium (Esbjerg);Finsensgade 35;6700;Esbjerg;Region Syddanmark;465657;6147658;Esbjerg Sygehus Grindsted Sygehus;244641000016001
+diabetesambulatorium;SVS Diabetes og Hormon Ambulatorium (Grindsted);Engparken 1;7200;Grindsted;Region Syddanmark;495497;6178817;Esbjerg Sygehus Grindsted Sygehus;244651000016003
+diabetesambulatorium;OUH Steno Diabetesamb. 3 (Odense);Kløvervænget 10 3;5000;Odense C;Region Syddanmark;586664;6138190;Odense Universitetshospital - Svendborg;683571000016003
+diabetesambulatorium;OUH Medicinsk Ambulatorium M (Svendborg);Baagøes Alle 15;5700;Svendborg;Region Syddanmark;602598;6102164;Odense Universitetshospital - Svendborg;486491000016006
+diabetesambulatorium;SLB diabetes/hormonsygdomme (Middelfart);Østre Hougvej 55;5500;Middelfart;Region Syddanmark;546666;6150310;Sygehus Lillebælt;1442871000016000
+diabetesambulatorium;SLB Diabetes/Hormonsygdomme, Medicinsk Ambulatorium;Sygehusvej 24;6000;Kolding;Region Syddanmark;530585;6150734;Sygehus Lillebælt;574881000016000
+diabetesambulatorium;SHS Diabetesamb. (Haderslev);Clausensvej 25;6100;Haderslev;Region Syddanmark;530665;6123414;Sygehus Sønderjylland;1480321000016004
+diabetesambulatorium;SHS Diabetes Ambulatorier (Aabenraa/Haderslev);Kresten Philipsens Vej 15;6200;Aabenraa;Region Syddanmark;524193;6101730;Sygehus Sønderjylland;520761000016009
+diabetesambulatorium;SHS Diabetes og Hormonambulatorium (Tønder);Carstensgade 6;6270;Tønder;Region Syddanmark;492039;6088207;Sygehus Sønderjylland;520741000016008
+diabetesambulatorium;SHS Diabetes og Hormonambulatorium (Sønderborg);Sydvang 1;6400;Sønderborg;Region Syddanmark;550344;6085792;Sygehus Sønderjylland;504441000016001
