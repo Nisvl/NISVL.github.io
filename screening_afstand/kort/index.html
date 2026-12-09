@@ -67,7 +67,7 @@ input.s{font:16px Inter,sans-serif;width:100%;padding:10px 12px;border:1px solid
 <body>
 <div class="band">
 <h1>Småøerne og Vestjylland har længst til screening</h1>
-<p class="lede">Gennemsnitlig afstand i luftlinje fra hver af Danmarks 2,6 mio. adgangsadresser til nærmeste øjenlæge med ydernummer eller nærmeste diabetesambulatorium under de sygehuse, der indberetter til Dansk Diabetes Database.</p>
+<p class="lede">Gennemsnitlig afstand i luftlinje fra hver af Danmarks 2,6 mio. adgangsadresser til nærmeste øjenlæge med ydernummer eller nærmeste hospitalsafdeling, der screener for diabetisk øjensygdom ifølge Diabase.</p>
 <div class="kpis" id="kpis"></div>
 
 <div class="ctl" role="group" aria-label="Kortvalg">
@@ -82,7 +82,7 @@ input.s{font:16px Inter,sans-serif;width:100%;padding:10px 12px;border:1px solid
   <div class="seg" id="maal" aria-label="Mål">
     <button data-v="alle" aria-pressed="true">Nærmeste samlet</button>
     <button data-v="øjenlæge" aria-pressed="false">Øjenlæge</button>
-    <button data-v="diabetesambulatorium" aria-pressed="false">Diabetesamb.</button>
+    <button data-v="diabetesambulatorium" aria-pressed="false">Hospital</button>
   </div>
   <div class="seg" id="lag" aria-label="Inddeling">
     <button data-v="sogne" aria-pressed="true">Sogne</button>
@@ -95,7 +95,7 @@ input.s{font:16px Inter,sans-serif;width:100%;padding:10px 12px;border:1px solid
   <div>
     <div class="fig" id="fig"><svg id="map" role="img" aria-label="Kort over gennemsnitlig afstand"></svg><div class="tip" id="tip"></div></div>
     <div class="legend" id="legend"></div>
-    <div class="keyrow"><span><i class="dot" style="background:#e8590c"></i>Øjenlæge med ydernummer</span><span><i class="dot" style="background:#14110f;border-radius:2px"></i>Diabetesambulatorium</span><span>Tynde linjer: sogne · kraftige linjer: kommuner · gråt: øvrige regioner</span></div>
+    <div class="keyrow"><span><i class="dot" style="background:#e8590c"></i>Øjenlæge med ydernummer</span><span><i class="dot" style="background:#14110f;border-radius:2px"></i>Hospitalsscreening (Diabase)</span><span>Tynde linjer: sogne · kraftige linjer: kommuner · gråt: øvrige regioner</span></div>
     <p id="load">Henter kortdata…</p>
   </div>
   <aside>
@@ -109,7 +109,7 @@ input.s{font:16px Inter,sans-serif;width:100%;padding:10px 12px;border:1px solid
 <ul class="notes">
   <li>Adresser: 2.616.132 gældende adgangsadresser (husnumre) fra DAR via Datafordeler, december 2026. En opgang med flere lejligheder tæller én gang, og erhvervs- og sommerhusadresser tæller med.</li>
   <li>Øjenlæger: 186 aktive øjenlæger i SOR med overenskomst-ydernummer (09xxxx) under en speciallægepraksis, på 156 adresser.</li>
-  <li>Diabetesambulatorier: 42 matrikler i SOR med et aktivt diabetes- eller endokrinologisk ambulatorium under de sygehuse, der indgår i DDiD-årsrapporten 2025. Afstanden måles på tværs af regionsgrænser.</li>
+  <li>Hospitalsscreening: 35 afdelinger fra Tabel D.1 i Diabase-årsrapporten 2024 (diabetes-, endokrinologiske og øjenambulatorier), med koordinater fra SOR. I Region Syddanmark efter lokal oplysning: SDCO og Øjenafdeling E i Odense, Svendborg, Kolding, Esbjerg, Grindsted, Sønderborg og Tønder. Afstanden måles på tværs af regionsgrænser.</li>
   <li>Afstand er luftlinje og tager ikke højde for vand eller vejnet; for øer er den reelle rejse længere.</li>
 </ul>
 </div>
@@ -119,7 +119,7 @@ input.s{font:16px Inter,sans-serif;width:100%;padding:10px 12px;border:1px solid
 const BR=[2,4,6,8,10,15,20,25];
 const LIGHT=['#cce3fd','#9dc8f7','#6aabf1','#338ced','#2370cd','#1b64be','#1757ac','#0f4a96','#0e3d7e'];
 const DARK=['#0e3d7e','#0f4a96','#1757ac','#1b64be','#2370cd','#338ced','#6aabf1','#9dc8f7','#cce3fd'];
-const NAV={'alle':'nærmeste screeningssted','øjenlæge':'nærmeste øjenlæge','diabetesambulatorium':'nærmeste diabetesambulatorium'};
+const NAV={'alle':'nærmeste screeningssted','øjenlæge':'nærmeste øjenlæge','diabetesambulatorium':'nærmeste hospitalsscreening'};
 const st={maal:'alle',lag:'sogne',reg:'',vis:true,sel:null,q:''};
 const data={};let steder=[];
 const svg=document.getElementById('map'),tip=document.getElementById('tip'),fig=document.getElementById('fig');
@@ -164,7 +164,7 @@ function legend(){
 function kpis(){
   const F=data.sogne.features.filter(inR).map(f=>f.properties),tot=F.reduce((a,p)=>a+p.antal_adresser,0);
   const m=t=>F.reduce((a,p)=>a+p['gns_'+t]*p.antal_adresser,0)/tot;
-  document.getElementById('kpis').innerHTML=[['alle','Gns. til nærmeste screeningssted'],['øjenlæge','Gns. til nærmeste øjenlæge'],['diabetesambulatorium','Gns. til nærmeste diabetesambulatorium']]
+  document.getElementById('kpis').innerHTML=[['alle','Gns. til nærmeste screeningssted'],['øjenlæge','Gns. til nærmeste øjenlæge'],['diabetesambulatorium','Gns. til nærmeste hospitalsscreening']]
     .map(([t,l])=>`<div class="kpi"><b>${km(m(t))}</b><span>${l}</span></div>`).join('');
 }
 function table(){
@@ -181,7 +181,7 @@ function showTip(i,ev){
   ${p.antal_adresser.toLocaleString('da-DK')} adresser<br>
   Nærmeste samlet: <span class="n">${km(p.gns_alle)}</span><br>
   Øjenlæge: <span class="n">${km(p.gns_øjenlæge)}</span> <span class="n">(maks ${km(p.max_øjenlæge)})</span><br>
-  Diabetesamb.: <span class="n">${km(p.gns_diabetesambulatorium)}</span> <span class="n">(maks ${km(p.max_diabetesambulatorium)})</span>`;
+  Hospital: <span class="n">${km(p.gns_diabetesambulatorium)}</span> <span class="n">(maks ${km(p.max_diabetesambulatorium)})</span>`;
   let x=ev.clientX-r.left+14,y=ev.clientY-r.top+14;
   const w=tip.offsetWidth,h=tip.offsetHeight;if(x+w>r.width)x=ev.clientX-r.left-w-14;if(y+h>r.height)y=ev.clientY-r.top-h-14;
   tip.style.left=Math.max(0,x)+'px';tip.style.top=Math.max(0,y)+'px';tip.style.opacity=1;
