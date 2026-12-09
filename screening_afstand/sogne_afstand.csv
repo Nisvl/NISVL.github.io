@@ -1,4 +1,4 @@
-﻿navn;kode;kommune;region;antal_adresser;gns_øjenlæge;median_øjenlæge;max_øjenlæge;gns_diabetesambulatorium;median_diabetesambulatorium;max_diabetesambulatorium;gns_alle;median_alle;max_alle
+﻿navn;kode;kommune;region;antal_adresser;gns_oejenlaege;median_oejenlaege;max_oejenlaege;gns_hospital;median_hospital;max_hospital;gns_naermeste_samlet;median_naermeste_samlet;max_naermeste_samlet
 Herstedvester;7155;Albertslund;Region Hovedstaden;3325;3,22;3,14;4,98;8,18;8,16;9,38;3,22;3,14;4,98
 Herstedøster;7148;Albertslund;Region Hovedstaden;5099;1,97;2,1;3,78;6,93;7,12;7,84;1,97;2,1;3,78
 Opstandelseskirkens;9134;Albertslund;Region Hovedstaden;2990;2,93;3,03;4,26;7,43;7,44;8,95;2,93;3,03;4,26
@@ -258,7 +258,7 @@ Hasle;8125;Aarhus;Region Midtjylland;2104;2,68;2,71;3,63;2,68;2,67;3,55;2,48;2,3
 Helligånds;9090;Aarhus;Region Midtjylland;2145;1,93;1,86;3,48;1,59;1,61;2,56;1,57;1,61;2,56
 Hjortshøj;8249;Aarhus;Region Midtjylland;1751;6,74;6,61;10,17;9,02;8,98;12,02;6,74;6,61;10,17
 Holme;8102;Aarhus;Region Midtjylland;3845;4,48;4,35;5,76;8,7;8,62;10,06;4,48;4,35;5,76
-Hvilsted;8113;Aarhus;Region Midtjylland;179;7,1;7,09;8,4;19,56;19,51;20,74;7,1;7,09;8,4
+Hvilsted;8113;Aarhus;Region Midtjylland;179;7,1;7,09;8,4;19,6;19,57;20,75;7,1;7,09;8,4
 Kasted;8131;Aarhus;Region Midtjylland;110;3,45;3,88;4,23;2,4;2,83;3,21;2,4;2,83;3,21
 Kolt;8108;Aarhus;Region Midtjylland;3888;8,23;8,04;10,95;10,38;10,32;13,36;8,23;8,04;10,95
 Langenæs;8119;Aarhus;Region Midtjylland;571;1,25;1,29;1,76;5,45;5,48;6,11;1,25;1,29;1,76
@@ -327,39 +327,39 @@ Vitten;8061;Favrskov;Region Midtjylland;154;16,29;16,31;17,47;15,36;15,37;17,0;1
 Voldby;8023;Favrskov;Region Midtjylland;366;19,24;19,35;20,43;18,13;18,21;19,53;18,13;18,21;19,53
 Voldum;8143;Favrskov;Region Midtjylland;496;11,46;11,45;14,2;13,74;13,75;16,23;11,46;11,45;14,2
 Ødum;8147;Favrskov;Region Midtjylland;626;14,03;14,13;15,15;13,75;13,66;16,14;13,57;13,62;14,92
-As;7958;Hedensted;Region Midtjylland;817;14,84;14,6;17,96;14,16;13,9;17,28;14,16;13,9;17,28
-Barrit;7956;Hedensted;Region Midtjylland;757;16,48;16,67;18,45;16,85;17,13;20,39;16,48;16,66;18,45
-Bjerre;7949;Hedensted;Region Midtjylland;364;8,36;8,34;10,92;8,68;8,65;11,16;8,36;8,34;10,92
-Daugård;7953;Hedensted;Region Midtjylland;708;10,77;10,87;12,67;18,29;17,86;20,94;10,77;10,87;12,67
-Glud;7962;Hedensted;Region Midtjylland;1951;12,68;13,22;13,96;11,73;12,24;13,15;11,73;12,24;13,15
-Hammer;8004;Hedensted;Region Midtjylland;92;22,07;22,0;24,97;27,91;27,84;30,14;22,07;22,0;24,97
-Hedensted;7971;Hedensted;Region Midtjylland;4858;12,17;12,21;13,47;14,97;15,0;18,35;12,17;12,21;13,47
-Hjarnø;7963;Hedensted;Region Midtjylland;81;14,39;14,3;15,78;13,18;13,08;14,57;13,18;13,08;14,57
-Hornborg;8058;Hedensted;Region Midtjylland;395;11,89;11,42;15,08;13,83;13,36;17,04;11,89;11,42;15,08
-Hornum;7955;Hedensted;Region Midtjylland;71;13,53;13,33;14,88;14,11;13,9;15,5;13,53;13,33;14,88
-Hvirring;8057;Hedensted;Region Midtjylland;1033;14,14;14,54;17,27;16,05;16,48;19,2;14,14;14,54;17,27
-Juelsminde;9112;Hedensted;Region Midtjylland;2361;19,67;19,69;21,38;19,25;19,27;20,91;19,25;19,27;20,91
-Klakring;7959;Hedensted;Region Midtjylland;801;18,79;18,97;19,88;18,5;18,66;19,58;18,5;18,66;19,58
-Klejs;9262;Hedensted;Region Midtjylland;198;14,31;14,33;16,22;14,06;14,09;15,97;14,06;14,09;15,97
-Korning;7970;Hedensted;Region Midtjylland;366;8,85;8,84;11,18;10,8;10,79;13,09;8,85;8,84;11,18
-Langskov;7901;Hedensted;Region Midtjylland;575;13,53;13,77;15,14;22,03;21,88;24,57;13,53;13,77;15,14
-Linnerup;8002;Hedensted;Region Midtjylland;176;19,83;19,86;21,89;23,62;23,66;25,8;19,83;19,86;21,89
-Løsning;7969;Hedensted;Region Midtjylland;2031;11,5;11,5;12,87;13,21;13,22;14,63;11,5;11,5;12,87
-Nebsager;7948;Hedensted;Region Midtjylland;951;11,81;11,8;13,88;12,1;12,1;14,1;11,81;11,8;13,88
-Rårup;7960;Hedensted;Region Midtjylland;649;11,15;11,1;14,03;10,86;10,89;13,57;10,86;10,88;13,57
-Sindbjerg;7899;Hedensted;Region Midtjylland;955;9,72;9,56;13,77;20,29;20,2;23,8;9,72;9,56;13,77
-Skjold;7961;Hedensted;Region Midtjylland;294;8,99;8,87;11,77;8,25;8,16;11,06;8,25;8,16;11,06
-Stenderup;7951;Hedensted;Region Midtjylland;451;9,08;8,29;11,67;9,88;9,19;12,17;9,08;8,29;11,67
-Store Dalby;7972;Hedensted;Region Midtjylland;70;12,46;12,49;13,56;13,67;13,72;14,94;12,46;12,49;13,56
-Stouby;7954;Hedensted;Region Midtjylland;856;14,98;15,28;16,78;18,59;18,7;21,91;14,98;15,28;16,78
-Tørring;8003;Hedensted;Region Midtjylland;2063;16,42;16,49;19,9;24,47;24,46;27,0;16,42;16,49;19,9
-Uldum;7900;Hedensted;Region Midtjylland;854;15,38;15,44;17,0;18,16;18,01;21,38;15,38;15,44;17,0
-Urlev;7950;Hedensted;Region Midtjylland;120;11,16;11,32;13,2;12,22;12,32;14,13;11,16;11,32;13,2
-Vrigsted;7957;Hedensted;Region Midtjylland;159;15,37;15,36;16,93;15,76;15,7;17,95;15,37;15,36;16,93
-Åle;8001;Hedensted;Region Midtjylland;464;17,86;17,76;20,53;19,8;19,68;22,4;17,86;17,76;20,53
-Ølsted;7965;Hedensted;Region Midtjylland;550;7,83;7,82;9,6;9,34;9,36;11,06;7,83;7,82;9,6
-Ørum;7952;Hedensted;Region Midtjylland;132;13,56;13,42;14,98;16,04;16,11;17,19;13,56;13,42;14,98
-Øster Snede;7897;Hedensted;Region Midtjylland;1042;11,39;11,68;14,52;16,61;16,26;21,46;11,39;11,68;14,52
+As;7958;Hedensted;Region Midtjylland;817;14,84;14,6;17,96;14,26;14,01;17,39;14,26;14,01;17,39
+Barrit;7956;Hedensted;Region Midtjylland;757;16,48;16,67;18,45;16,87;17,15;20,4;16,48;16,67;18,45
+Bjerre;7949;Hedensted;Region Midtjylland;364;8,36;8,34;10,92;8,67;8,64;11,16;8,36;8,34;10,92
+Daugård;7953;Hedensted;Region Midtjylland;708;10,77;10,87;12,67;18,21;17,77;20,86;10,77;10,87;12,67
+Glud;7962;Hedensted;Region Midtjylland;1951;12,68;13,22;13,96;11,86;12,37;13,26;11,86;12,37;13,26
+Hammer;8004;Hedensted;Region Midtjylland;92;22,07;22,0;24,97;27,76;27,68;30,12;22,07;22,0;24,97
+Hedensted;7971;Hedensted;Region Midtjylland;4858;12,17;12,21;13,47;14,87;14,9;18,26;12,17;12,21;13,47
+Hjarnø;7963;Hedensted;Region Midtjylland;81;14,39;14,3;15,78;13,33;13,23;14,72;13,33;13,23;14,72
+Hornborg;8058;Hedensted;Region Midtjylland;395;11,89;11,42;15,08;13,68;13,2;16,88;11,89;11,42;15,08
+Hornum;7955;Hedensted;Region Midtjylland;71;13,53;13,33;14,88;14,08;13,87;15,47;13,53;13,33;14,88
+Hvirring;8057;Hedensted;Region Midtjylland;1033;14,14;14,54;17,27;15,89;16,32;19,04;14,14;14,54;17,27
+Juelsminde;9112;Hedensted;Region Midtjylland;2361;19,67;19,69;21,38;19,33;19,36;21,0;19,33;19,36;21,0
+Klakring;7959;Hedensted;Region Midtjylland;801;18,79;18,97;19,88;18,57;18,73;19,65;18,57;18,73;19,65
+Klejs;9262;Hedensted;Region Midtjylland;198;14,31;14,33;16,22;14,13;14,15;16,03;14,13;14,15;16,03
+Korning;7970;Hedensted;Region Midtjylland;366;8,85;8,84;11,18;10,64;10,64;12,94;8,85;8,84;11,18
+Langskov;7901;Hedensted;Region Midtjylland;575;13,53;13,77;15,14;21,87;21,73;24,42;13,53;13,77;15,14
+Linnerup;8002;Hedensted;Region Midtjylland;176;19,83;19,86;21,89;23,46;23,51;25,65;19,83;19,86;21,89
+Løsning;7969;Hedensted;Region Midtjylland;2031;11,5;11,5;12,87;13,08;13,09;14,5;11,5;11,5;12,87
+Nebsager;7948;Hedensted;Region Midtjylland;951;11,81;11,8;13,88;12,1;12,09;14,11;11,81;11,8;13,88
+Rårup;7960;Hedensted;Region Midtjylland;649;11,15;11,1;14,03;10,92;10,95;13,65;10,92;10,94;13,65
+Sindbjerg;7899;Hedensted;Region Midtjylland;955;9,72;9,56;13,77;20,15;20,07;23,66;9,72;9,56;13,77
+Skjold;7961;Hedensted;Region Midtjylland;294;8,99;8,87;11,77;8,36;8,29;11,16;8,36;8,29;11,16
+Stenderup;7951;Hedensted;Region Midtjylland;451;9,08;8,29;11,67;9,83;9,13;12,15;9,08;8,29;11,67
+Store Dalby;7972;Hedensted;Region Midtjylland;70;12,46;12,49;13,56;13,59;13,64;14,86;12,46;12,49;13,56
+Stouby;7954;Hedensted;Region Midtjylland;856;14,98;15,28;16,78;18,56;18,67;21,87;14,98;15,28;16,78
+Tørring;8003;Hedensted;Region Midtjylland;2063;16,42;16,49;19,9;24,32;24,31;26,84;16,42;16,49;19,9
+Uldum;7900;Hedensted;Region Midtjylland;854;15,38;15,44;17,0;18,0;17,85;21,23;15,38;15,44;17,0
+Urlev;7950;Hedensted;Region Midtjylland;120;11,16;11,32;13,2;12,15;12,25;14,07;11,16;11,32;13,2
+Vrigsted;7957;Hedensted;Region Midtjylland;159;15,37;15,36;16,93;15,75;15,69;17,95;15,37;15,36;16,93
+Åle;8001;Hedensted;Region Midtjylland;464;17,86;17,76;20,53;19,64;19,52;22,25;17,86;17,76;20,53
+Ølsted;7965;Hedensted;Region Midtjylland;550;7,83;7,82;9,6;9,23;9,24;10,96;7,83;7,82;9,6
+Ørum;7952;Hedensted;Region Midtjylland;132;13,56;13,42;14,98;15,97;16,05;17,13;13,56;13,42;14,98
+Øster Snede;7897;Hedensted;Region Midtjylland;1042;11,39;11,68;14,52;16,48;16,12;21,33;11,39;11,68;14,52
 Arnborg;8811;Herning;Region Midtjylland;555;13,45;13,36;17,41;17,16;17,08;22,06;13,45;13,36;17,41
 Assing;8809;Herning;Region Midtjylland;1763;13,79;13,59;19,86;14,25;13,93;20,91;13,77;13,58;19,86
 Aulum;8792;Herning;Region Midtjylland;2170;14,91;14,91;17,59;13,35;13,46;16,33;13,27;13,43;15,93
@@ -424,36 +424,36 @@ Tvis;8746;Holstebro;Region Midtjylland;854;7,11;6,85;12,66;7,93;7,63;13,12;7,11;
 Ulfborg;8742;Holstebro;Region Midtjylland;1425;20,03;20,47;21,01;21,27;21,73;22,58;20,03;20,47;21,01
 Vemb;8828;Holstebro;Region Midtjylland;819;17,15;17,31;18,95;17,56;17,72;19,39;17,15;17,31;18,95
 Vinderup;9202;Holstebro;Region Midtjylland;1699;16,28;16,3;17,77;15,37;15,38;17,91;15,37;15,38;17,19
-Brædstrup;7994;Horsens;Region Midtjylland;1992;19,04;19,04;21,83;20,48;20,48;23,47;19,04;19,04;21,83
-Endelave;8059;Horsens;Region Midtjylland;328;25,55;25,16;27,21;28,35;27,99;30,39;25,55;25,16;27,21
-Føvling;7995;Horsens;Region Midtjylland;238;16,43;16,44;18,88;18,04;18,05;20,56;16,43;16,44;18,88
-Gangsted;8050;Horsens;Region Midtjylland;119;10,39;10,58;11,1;10,61;10,42;13,04;9,95;10,01;10,58
-Grædstrup;7991;Horsens;Region Midtjylland;499;19,86;20,27;22,88;20,16;20,76;24,06;19,86;20,27;22,88
-Hansted;8047;Horsens;Region Midtjylland;1937;4,16;4,34;7,51;4,54;4,79;8,2;4,16;4,33;7,51
-Hatting;7964;Horsens;Region Midtjylland;1335;5,04;4,88;9,38;6,97;6,83;11,16;5,04;4,88;9,38
-Kattrup;8042;Horsens;Region Midtjylland;172;8,98;9,14;10,07;10,36;10,27;12,08;8,92;9,11;9,74
-Klostersogn;8052;Horsens;Region Midtjylland;3435;1,14;1,08;2,59;0,9;0,87;2,16;0,6;0,57;1,4
-Lundum;8046;Horsens;Region Midtjylland;127;8,02;8,34;9,22;9,06;9,38;10,31;8,02;8,34;9,22
-Nebel;8049;Horsens;Region Midtjylland;157;5,18;5,07;8,14;4,46;4,27;7,4;4,46;4,27;7,4
-Nim;8055;Horsens;Region Midtjylland;438;12,27;12,21;14,68;13,82;13,74;16,33;12,27;12,21;14,68
-Sønder Vissing;7989;Horsens;Region Midtjylland;641;16,17;16,33;18,59;17,27;17,46;19,82;16,16;16,26;18,59
-Sønderbro;9077;Horsens;Region Midtjylland;2010;0,96;0,89;3,17;2,64;2,47;5,13;0,96;0,89;3,17
-Søvind;8051;Horsens;Region Midtjylland;834;9,8;9,82;12,03;8,51;8,53;10,73;8,51;8,53;10,73
-Tamdrup;8054;Horsens;Region Midtjylland;2121;5,77;5,94;10,59;7,38;7,48;12,18;5,77;5,94;10,59
-Tolstrup;8043;Horsens;Region Midtjylland;1227;7,61;7,59;10,11;7,68;7,66;10,26;7,59;7,58;9,99
-Torsted;7966;Horsens;Region Midtjylland;4263;3,22;3,21;6,1;4,75;4,71;7,74;3,22;3,21;6,1
-Træden;7997;Horsens;Region Midtjylland;143;16,39;16,4;17,93;17,69;17,67;19,3;16,39;16,4;17,93
-Tyrsted;7967;Horsens;Region Midtjylland;5221;2,81;2,72;6,82;3,55;3,57;7,67;2,81;2,72;6,82
-Tyrsting;8006;Horsens;Region Midtjylland;95;20,56;20,45;23,15;22,26;22,12;24,59;20,56;20,45;23,15
-Tønning;7996;Horsens;Region Midtjylland;297;18,17;18,48;19,94;19,45;19,73;20,9;18,17;18,48;19,94
-Underup;8056;Horsens;Region Midtjylland;142;12,46;12,61;14,78;13,73;13,91;15,93;12,46;12,61;14,78
-Uth;7968;Horsens;Region Midtjylland;417;6,06;6,62;8,34;5,59;6,05;7,66;5,56;6,04;7,66
-Vedslet;8045;Horsens;Region Midtjylland;238;8,28;8,41;10,08;13,42;13,12;15,59;8,28;8,41;10,08
-Vor Frelsers;8053;Horsens;Region Midtjylland;4160;1,08;0,99;2,58;2,25;2,09;4,14;1,08;0,99;2,58
-Vær;8048;Horsens;Region Midtjylland;2704;4,18;4,08;8,14;2,85;2,73;6,83;2,85;2,73;6,83
-Yding;8038;Horsens;Region Midtjylland;201;10,77;10,86;14,03;16,36;16,72;19,14;10,77;10,86;14,03
-Ørridslev;8044;Horsens;Region Midtjylland;1471;9,34;9,74;10,75;9,41;10,16;11,97;8,98;9,67;10,32
-Østbirk;8037;Horsens;Region Midtjylland;1824;12,8;12,96;15,61;13,86;13,87;19,74;12,8;12,96;15,61
+Brædstrup;7994;Horsens;Region Midtjylland;1992;19,04;19,04;21,83;20,35;20,34;23,32;19,04;19,04;21,83
+Endelave;8059;Horsens;Region Midtjylland;328;25,55;25,16;27,21;28,5;28,14;30,54;25,55;25,16;27,21
+Føvling;7995;Horsens;Region Midtjylland;238;16,43;16,44;18,88;17,9;17,91;20,41;16,43;16,44;18,88
+Gangsted;8050;Horsens;Region Midtjylland;119;10,39;10,58;11,1;10,72;10,53;13,14;10,01;10,12;10,58
+Grædstrup;7991;Horsens;Region Midtjylland;499;19,86;20,27;22,88;20,16;20,76;23,99;19,86;20,27;22,88
+Hansted;8047;Horsens;Region Midtjylland;1937;4,16;4,34;7,51;4,46;4,7;8,1;4,16;4,33;7,51
+Hatting;7964;Horsens;Region Midtjylland;1335;5,04;4,88;9,38;6,82;6,67;11,03;5,04;4,88;9,38
+Kattrup;8042;Horsens;Region Midtjylland;172;8,98;9,14;10,07;10,39;10,29;12,12;8,93;9,11;9,74
+Klostersogn;8052;Horsens;Region Midtjylland;3435;1,14;1,08;2,59;0,85;0,81;2,01;0,6;0,55;1,47
+Lundum;8046;Horsens;Region Midtjylland;127;8,02;8,34;9,22;8,94;9,26;10,19;8,02;8,34;9,22
+Nebel;8049;Horsens;Region Midtjylland;157;5,18;5,07;8,14;4,49;4,31;7,44;4,49;4,31;7,44
+Nim;8055;Horsens;Region Midtjylland;438;12,27;12,21;14,68;13,67;13,6;16,19;12,27;12,21;14,68
+Sønder Vissing;7989;Horsens;Region Midtjylland;641;16,17;16,33;18,59;17,27;17,46;19,76;16,16;16,26;18,59
+Sønderbro;9077;Horsens;Region Midtjylland;2010;0,96;0,89;3,17;2,5;2,33;4,97;0,96;0,89;3,17
+Søvind;8051;Horsens;Region Midtjylland;834;9,8;9,82;12,03;8,64;8,66;10,88;8,64;8,66;10,88
+Tamdrup;8054;Horsens;Region Midtjylland;2121;5,77;5,94;10,59;7,23;7,33;12,03;5,77;5,94;10,59
+Tolstrup;8043;Horsens;Region Midtjylland;1227;7,61;7,59;10,11;7,63;7,61;10,23;7,58;7,56;9,98
+Torsted;7966;Horsens;Region Midtjylland;4263;3,22;3,21;6,1;4,63;4,59;7,61;3,22;3,21;6,1
+Træden;7997;Horsens;Region Midtjylland;143;16,39;16,4;17,93;17,56;17,55;19,17;16,39;16,4;17,93
+Tyrsted;7967;Horsens;Region Midtjylland;5221;2,81;2,72;6,82;3,48;3,5;7,61;2,81;2,72;6,82
+Tyrsting;8006;Horsens;Region Midtjylland;95;20,56;20,45;23,15;22,12;21,98;24,55;20,56;20,45;23,15
+Tønning;7996;Horsens;Region Midtjylland;297;18,17;18,48;19,94;19,34;19,66;20,83;18,17;18,48;19,94
+Underup;8056;Horsens;Region Midtjylland;142;12,46;12,61;14,78;13,6;13,79;15,81;12,46;12,61;14,78
+Uth;7968;Horsens;Region Midtjylland;417;6,06;6,62;8,34;5,67;6,15;7,76;5,64;6,13;7,76
+Vedslet;8045;Horsens;Region Midtjylland;238;8,28;8,41;10,08;13,5;13,19;15,65;8,28;8,41;10,08
+Vor Frelsers;8053;Horsens;Region Midtjylland;4160;1,08;0,99;2,58;2,11;1,94;3,99;1,08;0,99;2,58
+Vær;8048;Horsens;Region Midtjylland;2704;4,18;4,08;8,14;2,99;2,88;6,94;2,99;2,88;6,94
+Yding;8038;Horsens;Region Midtjylland;201;10,77;10,86;14,03;16,29;16,65;19,05;10,77;10,86;14,03
+Ørridslev;8044;Horsens;Region Midtjylland;1471;9,34;9,74;10,75;9,48;10,23;12,05;9,01;9,68;10,4
+Østbirk;8037;Horsens;Region Midtjylland;1824;12,8;12,96;15,61;13,77;13,77;19,64;12,8;12,96;15,61
 Blåhøj;7980;Ikast-Brande;Region Midtjylland;482;13,17;13,52;15,22;13,42;13,77;15,59;13,17;13,52;15,22
 Bording;8812;Ikast-Brande;Region Midtjylland;1708;6,97;7,24;9,23;18,29;17,94;21,31;6,97;7,24;9,23
 Brande;7974;Ikast-Brande;Region Midtjylland;4419;21,47;21,77;22,76;24,22;24,32;29,03;21,47;21,77;22,76
@@ -466,8 +466,8 @@ Gludsted;9288;Ikast-Brande;Region Midtjylland;309;14,67;15,01;17,12;21,87;21,65;
 Hampen;9289;Ikast-Brande;Region Midtjylland;317;18,58;18,23;20,94;21,43;21,18;25,25;18,58;18,23;20,94
 Ikast;8802;Ikast-Brande;Region Midtjylland;4799;1,04;0,85;3,62;16,86;16,76;20,19;1,04;0,85;3,62
 Isenvad;9123;Ikast-Brande;Region Midtjylland;583;5,68;5,34;11,28;20,34;20,55;23,19;5,68;5,34;11,28
-Klovborg;8005;Ikast-Brande;Region Midtjylland;565;23,28;23,33;25,95;24,96;25,1;27,77;23,28;23,33;25,95
-Nørre Snede;7999;Ikast-Brande;Region Midtjylland;1466;23,89;24,06;26,7;25,03;25,08;29,42;23,89;24,06;26,7
+Klovborg;8005;Ikast-Brande;Region Midtjylland;565;23,28;23,33;25,95;24,83;24,95;27,62;23,28;23,33;25,95
+Nørre Snede;7999;Ikast-Brande;Region Midtjylland;1466;23,89;24,06;26,7;25,03;25,08;29,38;23,89;24,06;26,7
 Skærlund;9281;Ikast-Brande;Region Midtjylland;117;16,52;16,32;19,41;16,81;16,61;19,65;16,52;16,32;19,41
 Uhre;9282;Ikast-Brande;Region Midtjylland;287;20,68;20,84;22,2;21,22;21,16;23,9;20,68;20,84;22,2
 Bøvling;8847;Lemvig;Region Midtjylland;708;26,87;26,89;31,73;26,78;26,8;31,67;26,78;26,8;31,67
@@ -527,20 +527,20 @@ Voldby;8235;Norddjurs;Region Midtjylland;354;5,3;5,34;7,54;50,65;50,45;54,52;5,3
 Ørsted;8264;Norddjurs;Region Midtjylland;1196;18,73;18,85;23,23;17,86;17,95;22,35;17,86;17,95;22,35
 Ørum;8161;Norddjurs;Region Midtjylland;743;13,34;12,83;17,36;38,15;38,65;41,55;13,34;12,83;17,36
 Øster Alling;8221;Norddjurs;Region Midtjylland;254;17,68;17,01;21,52;18,46;17,8;22,4;17,68;17,01;21,52
-Alrø;8099;Odder;Region Midtjylland;90;12,98;13,07;13,74;12,29;12,1;14,92;12,08;12,1;13,17
-Bjerager;8092;Odder;Region Midtjylland;764;6,23;6,85;8,14;25,06;25,54;26,53;6,23;6,85;8,14
-Falling;8095;Odder;Region Midtjylland;365;8,62;8,24;11,33;16,0;15,69;18,09;8,62;8,24;11,33
-Gosmer;8096;Odder;Region Midtjylland;244;7,08;7,68;9,11;21,49;21,19;23,9;7,08;7,68;9,11
-Gylling;8098;Odder;Region Midtjylland;534;9,46;9,12;13,9;18,72;18,65;22,11;9,46;9,12;13,9
-Halling;8097;Odder;Region Midtjylland;1027;8,63;8,86;9,62;24,18;24,27;24,85;8,63;8,86;9,62
-Hundslund;8093;Odder;Region Midtjylland;702;8,76;8,76;11,97;12,69;12,51;16,02;8,74;8,76;11,65
+Alrø;8099;Odder;Region Midtjylland;90;12,98;13,07;13,74;12,44;12,25;15,08;12,2;12,24;13,2
+Bjerager;8092;Odder;Region Midtjylland;764;6,23;6,85;8,14;25,13;25,59;26,61;6,23;6,85;8,14
+Falling;8095;Odder;Region Midtjylland;365;8,62;8,24;11,33;16,15;15,84;18,24;8,62;8,24;11,33
+Gosmer;8096;Odder;Region Midtjylland;244;7,08;7,68;9,11;21,64;21,33;24,05;7,08;7,68;9,11
+Gylling;8098;Odder;Region Midtjylland;534;9,46;9,12;13,9;18,87;18,8;22,26;9,46;9,12;13,9
+Halling;8097;Odder;Region Midtjylland;1027;8,63;8,86;9,62;24,33;24,42;25,0;8,63;8,86;9,62
+Hundslund;8093;Odder;Region Midtjylland;702;8,76;8,76;11,97;12,82;12,64;16,14;8,75;8,76;11,7
 Nølev;8090;Odder;Region Midtjylland;104;4,26;4,22;5,63;21,17;21,53;22,31;4,26;4,22;5,63
-Odder;8087;Odder;Region Midtjylland;5981;1,31;1,24;5,67;21,06;21,01;23,3;1,31;1,24;5,67
-Randlev;8091;Odder;Region Midtjylland;293;3,76;3,72;5,56;21,96;22,05;23,2;3,76;3,72;5,56
+Odder;8087;Odder;Region Midtjylland;5981;1,31;1,24;5,67;21,17;21,12;23,42;1,31;1,24;5,67
+Randlev;8091;Odder;Region Midtjylland;293;3,76;3,72;5,56;22,1;22,18;23,33;3,76;3,72;5,56
 Saksild;8089;Odder;Region Midtjylland;2269;6,78;6,51;9,87;23,03;23,37;25,48;6,78;6,51;9,87
-Torrild;8088;Odder;Region Midtjylland;229;5,99;6,02;8,27;16,97;17,01;19,35;5,99;6,02;8,27
+Torrild;8088;Odder;Region Midtjylland;229;5,99;6,02;8,27;17,06;17,1;19,44;5,99;6,02;8,27
 Tunø;8086;Odder;Region Midtjylland;266;18,21;18,57;19,31;31,43;31,86;32,17;18,21;18,57;19,31
-Ørting;8094;Odder;Region Midtjylland;409;4,98;4,98;6,01;18,37;18,48;20,03;4,98;4,98;6,01
+Ørting;8094;Odder;Region Midtjylland;409;4,98;4,98;6,01;18,51;18,62;20,17;4,98;4,98;6,01
 Albæk;8212;Randers;Region Midtjylland;266;8,19;7,95;11,18;7,29;7,01;10,31;7,29;7,01;10,31
 Asferg;8151;Randers;Region Midtjylland;509;11,39;11,46;12,5;11,39;11,31;13,9;11,24;11,31;12,37
 Borup;8208;Randers;Region Midtjylland;461;5,83;5,79;8,39;5,39;5,25;8,25;5,39;5,25;8,25
@@ -641,7 +641,7 @@ Vorgod;8766;Ringkøbing-Skjern;Region Midtjylland;913;17,27;17,59;20,63;13,38;13
 Væggerskilde;9275;Ringkøbing-Skjern;Region Midtjylland;141;20,25;19,94;22,87;20,38;20,82;22,86;19,18;19,34;20,36
 Ådum;8785;Ringkøbing-Skjern;Region Midtjylland;404;6,66;5,88;11,99;24,16;24,73;30,29;6,66;5,88;11,99
 Ølstrup;8771;Ringkøbing-Skjern;Region Midtjylland;281;10,45;10,79;12,99;29,98;29,61;33,56;10,45;10,79;12,99
-Samsø;9183;Samsø;Region Midtjylland;4718;30,22;31,14;34,42;42,88;43,89;48,64;30,22;31,14;34,42
+Samsø;9183;Samsø;Region Midtjylland;4718;30,22;31,14;34,42;42,99;44,05;48,79;30,22;31,14;34,42
 Alderslyst;8019;Silkeborg;Region Midtjylland;3847;1,43;1,44;2,56;1,58;1,56;2,8;1,36;1,36;2,52
 Ans-Grønbæk;8596;Silkeborg;Region Midtjylland;1641;9,39;9,01;12,27;14,79;15,24;17,21;9,39;9,01;12,27
 Balle;8496;Silkeborg;Region Midtjylland;6005;3,05;2,98;7,29;3,55;3,48;7,84;3,04;2,98;7,29
@@ -679,17 +679,17 @@ Adslev;8013;Skanderborg;Region Midtjylland;222;7,51;7,28;9,67;15,74;16,07;17,98;
 Alling;8033;Skanderborg;Region Midtjylland;156;13,01;12,98;14,06;12,59;12,5;13,91;12,59;12,5;13,85
 Blegind;8011;Skanderborg;Region Midtjylland;400;8,96;8,9;10,18;14,8;14,75;16,36;8,96;8,9;10,18
 Dover;8014;Skanderborg;Region Midtjylland;913;8,36;8,94;10,81;19,16;18,95;22,6;8,36;8,94;10,81
-Fruering;8035;Skanderborg;Region Midtjylland;1069;5,61;6,27;7,82;19,37;19,72;20,59;5,61;6,27;7,82
+Fruering;8035;Skanderborg;Region Midtjylland;1069;5,61;6,27;7,82;19,4;19,73;20,62;5,61;6,27;7,82
 Galten;8085;Skanderborg;Region Midtjylland;2365;13,43;13,43;15,05;16,83;16,81;19,27;13,43;13,43;15,05
 Gammel Rye;7988;Skanderborg;Region Midtjylland;1015;13,29;13,92;15,1;13,7;13,86;18,82;13,06;13,63;14,97
-Hylke;8041;Skanderborg;Region Midtjylland;384;4,92;4,86;7,21;14,7;14,68;17,6;4,92;4,86;7,21
+Hylke;8041;Skanderborg;Region Midtjylland;384;4,92;4,86;7,21;14,73;14,71;17,63;4,92;4,86;7,21
 Hørning;8012;Skanderborg;Region Midtjylland;3260;8,57;8,51;10,11;14,36;14,49;17,0;8,57;8,51;10,11
 Låsby;8032;Skanderborg;Region Midtjylland;1206;15,11;15,22;16,13;15,53;15,55;18,97;14,97;15,08;15,93
 Mesing;8016;Skanderborg;Region Midtjylland;171;4,5;4,29;6,36;19,19;19,32;20,89;4,5;4,29;6,36
-Ovsted;8039;Skanderborg;Region Midtjylland;594;7,98;7,78;9,84;12,5;12,34;16,2;7,98;7,78;9,84
+Ovsted;8039;Skanderborg;Region Midtjylland;594;7,98;7,78;9,84;12,47;12,33;16,15;7,98;7,78;9,84
 Ry;9104;Skanderborg;Region Midtjylland;2850;11,66;11,73;13,51;16,04;15,98;17,76;11,66;11,73;13,51
 Sjelle;8075;Skanderborg;Region Midtjylland;213;16,07;15,81;18,38;14,98;14,7;17,24;14,98;14,7;17,24
-Skanderborg;9166;Skanderborg;Region Midtjylland;6178;1,65;1,57;6,18;19,86;19,89;22,39;1,65;1,57;6,18
+Skanderborg;9166;Skanderborg;Region Midtjylland;6178;1,65;1,57;6,18;19,87;19,9;22,38;1,65;1,57;6,18
 Skivholme;8077;Skanderborg;Region Midtjylland;563;13,72;13,49;16,98;12,61;12,39;15,84;12,61;12,39;15,84
 Skjørring;8076;Skanderborg;Region Midtjylland;167;16,42;16,4;18,81;17,55;17,41;18,9;16,4;16,4;17,77
 Skovby;8078;Skanderborg;Region Midtjylland;1730;13,71;13,78;14,63;14,44;14,47;16,02;13,57;13,65;14,62
@@ -697,10 +697,10 @@ Stilling;8010;Skanderborg;Region Midtjylland;1862;4,37;4,36;6,79;18,56;18,61;19,
 Stjær;8084;Skanderborg;Region Midtjylland;497;9,4;9,45;10,8;15,61;15,55;17,67;9,4;9,45;10,8
 Storring;8083;Skanderborg;Region Midtjylland;257;11,66;11,54;12,93;16,5;15,5;19,62;11,66;11,54;12,93
 Tulstrup;8034;Skanderborg;Region Midtjylland;352;12,52;12,66;14,6;15,62;15,59;19,2;12,44;12,57;14,41
-Tåning;8040;Skanderborg;Region Midtjylland;156;5,7;5,86;7,97;16,0;16,06;18,21;5,7;5,86;7,97
+Tåning;8040;Skanderborg;Region Midtjylland;156;5,7;5,86;7,97;15,97;16,04;18,17;5,7;5,86;7,97
 Veng;8015;Skanderborg;Region Midtjylland;546;8,91;9,14;13,3;19,11;19,21;21,63;8,91;9,14;13,3
 Vitved;8036;Skanderborg;Region Midtjylland;402;8,04;8,54;8,94;17,89;17,88;19,07;8,04;8,54;8,94
-Voerladegård;7990;Skanderborg;Region Midtjylland;443;11,86;12,43;14,09;19,25;19,44;19,76;11,86;12,43;14,09
+Voerladegård;7990;Skanderborg;Region Midtjylland;443;11,86;12,43;14,09;19,22;19,43;19,71;11,86;12,43;14,09
 Balling;8551;Skive;Region Midtjylland;765;10,63;10,6;13,54;31,48;31,39;32,57;10,63;10,6;13,54
 Brøndum-Hvidbjerg;9326;Skive;Region Midtjylland;360;6,66;6,2;9,13;29,22;29,19;31,86;6,66;6,2;9,13
 Dommerby;8559;Skive;Region Midtjylland;751;3,46;3,3;5,33;23,47;23,52;24,65;3,46;3,3;5,33
@@ -1720,7 +1720,7 @@ Pjedsted;7921;Fredericia;Region Syddanmark;399;7,69;7,56;9,57;15,54;15,63;17,3;7
 Sankt Michaelis;7911;Fredericia;Region Syddanmark;1446;0,7;0,67;2,54;18,28;18,34;18,96;0,7;0,67;2,54
 Taulov;7915;Fredericia;Region Syddanmark;3142;6,18;6,19;8,45;9,52;9,51;13,41;6,16;6,19;7,93
 Trinitatis;7909;Fredericia;Region Syddanmark;1957;0,72;0,54;1,98;19,24;19,08;20,54;0,72;0,54;1,98
-Vejlby;7910;Fredericia;Region Syddanmark;1130;5,95;6,0;9,18;22,03;21,69;26,76;5,95;6,0;9,18
+Vejlby;7910;Fredericia;Region Syddanmark;1130;5,95;6,0;9,18;22,03;21,69;26,77;5,95;6,0;9,18
 Bevtoft;8957;Haderslev;Region Syddanmark;698;18,57;18,58;24,04;35,18;35,53;37,08;18,57;18,58;24,04
 Bjerning;8967;Haderslev;Region Syddanmark;172;5,4;5,8;6,79;22,35;22,06;24,2;5,4;5,8;6,79
 Fjelstrup;8982;Haderslev;Region Syddanmark;808;10,69;9,55;14,2;20,99;20,86;25,31;10,69;9,55;14,2
@@ -1836,7 +1836,7 @@ Grindløse;7852;Nordfyns;Region Syddanmark;205;20,68;20,62;22,93;21,96;21,65;24,
 Guldbjerg;7859;Nordfyns;Region Syddanmark;91;16,88;17,01;18,97;22,2;22,11;24,02;16,88;17,01;18,97
 Hjadstrup;7892;Nordfyns;Region Syddanmark;405;14,68;14,65;16,61;15,95;15,95;17,95;14,68;14,65;16,61
 Hårslev;7864;Nordfyns;Region Syddanmark;693;11,97;12,45;15,1;21,25;21,38;24,98;11,97;12,45;15,1
-Klinte;7851;Nordfyns;Region Syddanmark;270;23,26;23,26;27,25;24,52;24,41;30,79;23,26;23,26;27,25
+Klinte;7851;Nordfyns;Region Syddanmark;270;23,26;23,26;27,25;24,53;24,41;30,89;23,26;23,26;27,25
 Krogsbølle;7848;Nordfyns;Region Syddanmark;1690;21,08;21,18;25,48;22,46;22,6;26,66;21,08;21,18;25,48
 Lunde;7843;Nordfyns;Region Syddanmark;350;10,42;10,48;12,99;11,59;11,71;14,04;10,42;10,48;12,99
 Melby;7862;Nordfyns;Region Syddanmark;116;16,87;16,91;17,94;18,9;18,89;20,12;16,87;16,91;17,94
@@ -2046,28 +2046,28 @@ Veerst;8933;Vejen;Region Syddanmark;286;13,66;13,73;15,74;18,35;17,84;22,5;13,66
 Vejen;8931;Vejen;Region Syddanmark;4871;1,26;1,22;3,67;22,19;22,14;24,98;1,26;1,22;3,67
 Åstrup;8897;Vejen;Region Syddanmark;690;20,58;20,95;23,01;22,88;22,97;26,47;20,56;20,95;22,97
 Øster Lindet;8953;Vejen;Region Syddanmark;401;17,44;18,39;20,22;29,81;30,19;32,13;17,44;18,39;20,22
-Bredballe;9100;Vejle;Region Syddanmark;3816;4,41;4,54;5,51;23,29;23,33;24,46;4,41;4,54;5,51
+Bredballe;9100;Vejle;Region Syddanmark;3816;4,41;4,54;5,51;23,2;23,23;24,4;4,41;4,54;5,51
 Bredsten;7903;Vejle;Region Syddanmark;1167;9,58;9,49;15,34;23,35;23,31;27,17;9,58;9,49;15,34
 Egtved;7925;Vejle;Region Syddanmark;1967;16,37;16,88;17,89;16,84;16,86;22,53;16,0;16,49;17,52
-Engum;7973;Vejle;Region Syddanmark;1638;6,8;6,55;9,62;20,73;21,06;23,02;6,8;6,55;9,62
+Engum;7973;Vejle;Region Syddanmark;1638;6,8;6,55;9,62;20,63;20,96;22,93;6,8;6,55;9,62
 Farre;9283;Vejle;Region Syddanmark;317;12,14;11,96;14,98;21,26;21,22;23,85;12,14;11,96;14,98
 Gadbjerg;7984;Vejle;Region Syddanmark;719;13,59;13,95;15,68;24,67;24,91;27,99;13,59;13,95;15,68
-Gauerslund;7916;Vejle;Region Syddanmark;5175;9,56;9,78;10,9;19,77;19,16;23,64;9,56;9,78;10,9
+Gauerslund;7916;Vejle;Region Syddanmark;5175;9,56;9,78;10,9;19,77;19,16;23,61;9,56;9,78;10,9
 Give;7983;Vejle;Region Syddanmark;3131;14,38;14,39;18,96;21,31;21,6;25,41;14,38;14,39;18,96
 Givskud;7975;Vejle;Region Syddanmark;695;16,25;16,54;18,65;26,85;27,07;29,8;16,25;16,54;18,65
-Grejs;7898;Vejle;Region Syddanmark;936;5,91;5,75;9,3;23,68;23,66;26,27;5,91;5,75;9,3
+Grejs;7898;Vejle;Region Syddanmark;936;5,91;5,75;9,3;23,55;23,53;26,13;5,91;5,75;9,3
 Gårslev;7922;Vejle;Region Syddanmark;2162;8,6;8,67;11,42;21,56;21,78;23,59;8,6;8,67;11,42
-Hornstrup;7896;Vejle;Region Syddanmark;908;2,95;3,43;6,5;24,13;24,4;25,76;2,95;3,43;6,5
-Hover;7906;Vejle;Region Syddanmark;2590;2,39;2,23;6,1;25,0;24,93;27,44;2,39;2,23;6,1
-Hvejsel;9188;Vejle;Region Syddanmark;504;12,67;12,49;17,3;27,24;26,91;30,33;12,67;12,49;17,3
+Hornstrup;7896;Vejle;Region Syddanmark;908;2,95;3,43;6,5;24,05;24,38;25,64;2,95;3,43;6,5
+Hover;7906;Vejle;Region Syddanmark;2590;2,39;2,23;6,1;24,98;24,92;27,44;2,39;2,23;6,1
+Hvejsel;9188;Vejle;Region Syddanmark;504;12,67;12,49;17,3;27,09;26,77;30,24;12,67;12,49;17,3
 Højen;7923;Vejle;Region Syddanmark;691;5,68;5,84;9,16;17,52;17,32;21,51;5,68;5,84;9,16
-Jelling;7905;Vejle;Region Syddanmark;2544;8,81;8,83;13,1;28,19;28,21;30,36;8,81;8,83;13,1
+Jelling;7905;Vejle;Region Syddanmark;2544;8,81;8,83;13,1;28,19;28,2;30,32;8,81;8,83;13,1
 Jerlev;7924;Vejle;Region Syddanmark;568;7,17;7,13;9,41;18,88;19,08;20,87;7,17;7,13;9,41
-Kollerup;7907;Vejle;Region Syddanmark;206;9,07;9,2;11,12;28,22;28,25;30,53;9,07;9,2;11,12
+Kollerup;7907;Vejle;Region Syddanmark;206;9,07;9,2;11,12;28,08;28,1;30,41;9,07;9,2;11,12
 Langelund;9285;Vejle;Region Syddanmark;402;8,48;8,65;12,36;13,06;13,5;16,61;8,48;8,65;12,36
 Lindeballe;7985;Vejle;Region Syddanmark;296;7,51;7,9;11,53;18,21;18,57;21,19;7,51;7,9;11,53
 Mølholm;7919;Vejle;Region Syddanmark;1768;1,68;1,68;2,68;21,68;21,72;22,58;1,68;1,68;2,68
-Nørremarks;9092;Vejle;Region Syddanmark;2444;1,92;1,94;3,56;24,75;24,7;25,66;1,92;1,94;3,56
+Nørremarks;9092;Vejle;Region Syddanmark;2444;1,92;1,94;3,56;24,71;24,68;25,57;1,92;1,94;3,56
 Nørup;7986;Vejle;Region Syddanmark;887;12,36;12,8;14,75;23,8;24,13;27,79;12,36;12,8;14,75
 Randbøl;7987;Vejle;Region Syddanmark;1042;8,07;7,65;13,86;19,27;19,0;23,72;8,07;7,65;13,86
 Ringive;7982;Vejle;Region Syddanmark;207;7,2;7,38;11,08;15,97;16,48;18,31;7,2;7,38;11,08
@@ -2079,13 +2079,13 @@ Smidstrup;7920;Vejle;Region Syddanmark;817;10,11;10,26;12,21;13,61;13,6;16,3;10,
 Thyregod;7977;Vejle;Region Syddanmark;1108;21,21;21,39;24,78;26,66;26,78;30,73;21,21;21,39;24,78
 Vejle Søndre;9350;Vejle;Region Syddanmark;2416;2,16;1,99;4,41;20,94;21,37;22,47;2,16;1,99;4,41
 Vester;7978;Vejle;Region Syddanmark;310;24,22;24,15;26,53;30,42;30,44;31,78;24,22;24,15;26,53
-Vindelev;7908;Vejle;Region Syddanmark;135;9,5;9,71;10,87;25,3;25,19;26,74;9,5;9,71;10,87
+Vindelev;7908;Vejle;Region Syddanmark;135;9,5;9,71;10,87;25,16;25,04;26,59;9,5;9,71;10,87
 Vinding;7917;Vejle;Region Syddanmark;2306;3,69;3,76;5,71;20,29;20,2;22,57;3,69;3,76;5,71
-Vonge;9286;Vejle;Region Syddanmark;541;18,58;18,31;24,69;28,65;28,61;31,59;18,58;18,31;24,69
+Vonge;9286;Vejle;Region Syddanmark;541;18,58;18,31;24,69;28,49;28,45;31,43;18,58;18,31;24,69
 Vor Frelsers;7894;Vejle;Region Syddanmark;2053;0,55;0,46;2,93;23,81;23,76;24,63;0,55;0,46;2,93
 Vorslunde;9284;Vejle;Region Syddanmark;108;13,53;13,41;15,73;15,91;16,34;18,2;13,53;13,41;15,73
 Ødsted;7926;Vejle;Region Syddanmark;988;10,42;10,19;15,2;17,71;17,89;20,54;10,42;10,19;15,2
-Øster Nykirke;7976;Vejle;Region Syddanmark;360;20,09;20,26;22,82;29,55;29,97;31,37;20,09;20,26;22,82
+Øster Nykirke;7976;Vejle;Region Syddanmark;360;20,09;20,26;22,82;29,55;29,97;31,34;20,09;20,26;22,82
 Øster Starup;7938;Vejle;Region Syddanmark;982;12,02;12,14;14,61;11,3;11,09;14,87;11,01;11,0;13,79
 Bregninge;7717;Ærø;Region Syddanmark;422;21,73;21,89;24,41;25,89;26,07;27,35;21,73;21,89;24,41
 Marstal;7714;Ærø;Region Syddanmark;2480;23,36;23,54;25,77;22,92;23,1;25,31;22,92;23,1;25,31
